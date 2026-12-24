@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>CAR MEDIA PRO — M3U • MP3 • VIDEO • ANDROID AUTO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="theme-modern-dark" id="appBody">
+
+  <!-- BEZEL / AUTOMOTIVE DASHBOARD ENCLOSURE -->
+  <div class="car-unit-bezel">
+    <div class="car-screen-frame">
+
+      <!-- TOP BAR / HEADER -->
+      <header class="top-header">
+        <div class="header-left">
+          <button class="icon-btn" id="btnSideMenu" title="Menú lateral">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+          <div class="brand-title" id="appBrandTitle">
+            <span class="brand-main">CAR <span class="brand-accent">MEDIA PRO</span></span>
+          </div>
+        </div>
+
+        <!-- MAIN SOURCE NAVIGATION TABS -->
+        <nav class="header-center-tabs">
+          <button class="nav-tab active purple-tab" id="tabRadio" data-source="radio">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+            <span>RADIO</span>
+          </button>
+          <button class="nav-tab blue-tab" id="tabMusic" data-source="music">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            <span>MÚSICA</span>
+          </button>
+          <button class="nav-tab green-tab" id="tabVideo" data-source="video">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            <span>VIDEOS</span>
+          </button>
+        </nav>
+
+        <!-- STATUS INDICATORS & CONTROLS -->
+        <div class="header-right">
+          <div class="status-pill" id="indicatorBluetooth" title="Bluetooth Conectado">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5"/></svg>
+          </div>
+          <div class="status-pill" id="indicatorWifi" title="Wi-Fi 5GHz OK">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+          </div>
+          <div class="status-pill signal-icon" id="indicatorSignal" title="Red Móvil 5G">
+            <span class="bar bar1"></span><span class="bar bar2"></span><span class="bar bar3"></span><span class="bar bar4"></span>
+          </div>
+          <div class="clock-display" id="clockDisplay">18:45</div>
+          <button class="icon-btn" id="btnToggleThemeMode" title="Modo Día/Noche">
+            <svg id="themeMoonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <button class="icon-btn" id="btnOpenSettings" title="Configuración">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- MAIN MULTI-ZONE DASHBOARD (EXACT LAYOUT AS IN PHOTO) -->
+      <main class="dashboard-grid">
+
+        <!-- ================= TOP ROW ================= -->
+
+        <!-- CARD 1: RADIO M3U (PURPLE ACCENT) -->
+        <section class="card card-radio-m3u" id="cardRadioM3u">
+          <div class="card-header">
+            <h2 class="card-title purple-text">RADIO M3U</h2>
+            <div class="subtabs-row">
+              <button class="subtab-btn active purple-subtab" data-filter="categorias">CATEGORÍAS</button>
+              <button class="subtab-btn purple-subtab" data-filter="paises">PAÍSES</button>
+              <button class="subtab-btn purple-subtab" data-filter="favoritos">FAVORITOS</button>
+            </div>
+          </div>
+
+          <!-- STATIONS LIST -->
+          <div class="station-list custom-scroll" id="radioStationList">
+            <!-- Dynamic station items inserted via JS -->
+          </div>
+
+          <div class="card-footer">
+            <button class="btn-add-m3u" id="btnAddM3u">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              <span>AGREGAR LISTA M3U</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- CARD 2: REPRODUCIENDO AHORA (MAGENTA/PURPLE ACCENT) -->
+        <section class="card card-now-playing" id="cardNowPlaying">
+          <div class="card-header">
+            <h2 class="card-title magenta-text">REPRODUCIENDO AHORA</h2>
+          </div>
+
+          <div class="now-playing-content">
+            <!-- ARTWORK & INFO ROW -->
+            <div class="art-and-info">
+              <div class="art-glow-box" id="nowPlayingArtBox">
+                <img src="" alt="Station Artwork" class="art-img" id="nowPlayingArt">
+                <div class="art-fallback-icon" id="nowPlayingFallbackIcon">
+                  <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><circle cx="12" cy="12" r="2"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+                </div>
+              </div>
+
+              <div class="meta-details">
+                <h3 class="track-title" id="nowPlayingTitle">LOS 40 PRINCIPALES</h3>
+                <p class="track-subtitle" id="nowPlayingSubtitle">España • Pop</p>
+                <div class="badge-row">
+                  <span class="live-badge" id="nowPlayingBadge">LIVE</span>
+                  <span class="quality-badge" id="nowPlayingKbps">128 kbps</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- REAL-TIME AUDIO SPECTRUM VISUALIZER -->
+            <div class="visualizer-container">
+              <canvas id="visualizerCanvas" width="380" height="60"></canvas>
+            </div>
+
+            <!-- PLAYBACK SCRUBBER / TIME -->
+            <div class="playback-progress-wrap">
+              <span class="time-label current-time" id="currentTimeLabel">00:35</span>
+              <div class="progress-bar-track" id="progressTrack">
+                <div class="progress-bar-fill" id="progressFill" style="width: 35%;"></div>
+                <div class="progress-thumb" id="progressThumb" style="left: 35%;"></div>
+              </div>
+              <span class="time-label total-time" id="totalTimeLabel">• EN VIVO</span>
+            </div>
+
+            <!-- PLAYER CONTROLS (CAR DESIGN) -->
+            <div class="player-controls">
+              <button class="control-btn" id="btnPrev" title="Anterior (Volante/Teclado)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="11 19 2 12 11 5 11 19"/><polygon points="22 19 13 12 22 5 22 19"/></svg>
+              </button>
+              
+              <button class="control-btn play-main-btn purple-glow-btn" id="btnPlayPause" title="Play / Pause">
+                <svg id="iconPlay" class="hidden" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                <svg id="iconPause" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+              </button>
+
+              <button class="control-btn" id="btnNext" title="Siguiente (Volante/Teclado)">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 4 15 12 5 20 5 4"/><polygon points="13 4 23 12 13 20 13 4"/></svg>
+              </button>
+
+              <button class="control-btn star-btn" id="btnToggleFavorite" title="Favorito">
+                <svg id="starIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </button>
+
+              <button class="control-btn" id="btnShuffleRepeat" title="Modo de Reproducción">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+              </button>
+            </div>
+
+            <!-- DOCK SUBTABS -->
+            <div class="now-playing-dock">
+              <button class="dock-item active" id="dockRadio">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><circle cx="12" cy="12" r="2"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+                <span>Radio</span>
+              </button>
+              <button class="dock-item" id="dockEqualizer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+                <span>Ecualizador</span>
+              </button>
+              <button class="dock-item" id="dockVisualizer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="10" width="3" height="11"/><rect x="7" y="6" width="3" height="15"/><rect x="12" y="3" width="3" height="18"/><rect x="17" y="8" width="3" height="13"/><rect x="22" y="12" width="3" height="9"/></svg>
+                <span>Visualizador</span>
+              </button>
+              <button class="dock-item" id="dockMore">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="5" cy="12" r="2"/></svg>
+                <span>Más</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- CARD 3: MÚSICA MP3 (BLUE ACCENT) -->
+        <section class="card card-music-mp3" id="cardMusicMp3">
+          <div class="card-header">
+            <div class="title-with-actions">
+              <h2 class="card-title blue-text">MÚSICA MP3</h2>
+              <div class="header-actions">
+                <button class="icon-btn-small" id="btnSearchMusic" title="Buscar">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </button>
+                <button class="icon-btn-small" id="btnMusicOptions" title="Opciones">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- SEARCH BAR (COLLAPSIBLE) -->
+            <div class="search-input-wrap hidden" id="musicSearchBar">
+              <input type="text" id="musicSearchInput" placeholder="Buscar canción, artista o álbum..." autocomplete="off">
+              <button class="clear-search-btn" id="btnClearSearch">&times;</button>
+            </div>
+
+            <!-- SUBTABS ROW -->
+            <div class="subtabs-row">
+              <button class="subtab-btn active blue-subtab" data-tab="canciones">CANCIONES</button>
+              <button class="subtab-btn blue-subtab" data-tab="artistas">ARTISTAS</button>
+              <button class="subtab-btn blue-subtab" data-tab="albumes">ÁLBUMES</button>
+              <button class="subtab-btn blue-subtab" data-tab="carpetas">CARPETAS</button>
+            </div>
+          </div>
+
+          <!-- SONGS LIST -->
+          <div class="music-list custom-scroll" id="musicTrackList">
+            <!-- Dynamic music items inserted via JS -->
+          </div>
+
+          <div class="card-footer">
+            <button class="btn-explore-music" id="btnExploreMusic">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              <span>EXPLORAR MÚSICA / USB</span>
+            </button>
+            <input type="file" id="localAudioFileInput" multiple accept="audio/*" style="display:none">
+          </div>
+        </section>
+
+        <!-- ================= BOTTOM ROW ================= -->
+
+        <!-- CARD 4: REPRODUCTOR DE VIDEO + LISTA DE VIDEOS (GREEN ACCENT) -->
+        <section class="card card-video-player" id="cardVideoPlayer">
+          <div class="video-grid-inner">
+            <!-- LEFT: MAIN VIDEO VIEWPORT -->
+            <div class="video-left-pane">
+              <div class="card-header-mini">
+                <h2 class="card-title green-text">REPRODUCTOR DE VIDEO</h2>
+              </div>
+              <div class="video-frame-container" id="videoFrameContainer">
+                <video id="mainVideoElement" playsinline preload="metadata" poster="">
+                  <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                  Tu navegador no soporta reproducción de video.
+                </video>
+                <div class="video-overlay-play-btn" id="videoOverlayPlay">
+                  <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                </div>
+                <!-- VIDEO OSD CONTROLS -->
+                <div class="video-osd-bar">
+                  <button class="video-osd-btn" id="btnVideoRewind10" title="Retroceder 10s">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="11 19 2 12 11 5"/><polyline points="22 19 13 12 22 5"/></svg>
+                  </button>
+                  <button class="video-osd-btn" id="btnVideoPlayPause" title="Play/Pause">
+                    <svg id="vIconPlay" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                    <svg id="vIconPause" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                  </button>
+                  <span class="video-time" id="videoCurrentTime">01:17</span>
+                  <div class="video-timeline-wrap" id="videoTimelineWrap">
+                    <div class="video-timeline-fill" id="videoTimelineFill" style="width: 32%;"></div>
+                  </div>
+                  <span class="video-time" id="videoDuration">03:45</span>
+                  <button class="video-osd-btn" id="btnVideoAspect" title="Ajuste de Aspecto (16:9, Auto-Fit)">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
+                  </button>
+                  <button class="video-osd-btn" id="btnVideoFullscreen" title="Pantalla Completa">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                  </button>
+                  <button class="video-osd-btn" id="btnVideoUpload" title="Cargar Video Local/USB">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  </button>
+                  <input type="file" id="localVideoFileInput" accept="video/*" style="display:none">
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT: VIDEO PLAYLIST -->
+            <div class="video-right-pane">
+              <div class="card-header-mini">
+                <h3 class="video-list-title green-light-text">LISTA DE VIDEOS</h3>
+              </div>
+              <div class="video-list custom-scroll" id="videoPlaylistItems">
+                <!-- Video items inserted via JS -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CARD 5: CONTENIDO RECOMENDADO (YOUTUBE / STREAMS) -->
+        <section class="card card-recommended-videos" id="cardRecommended">
+          <div class="card-header">
+            <h2 class="card-title green-text">CONTENIDO RECOMENDADO</h2>
+            <div class="yt-badge">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z"/><polygon points="9.545 15.568 15.818 12 9.545 8.432 9.545 15.568" fill="#ffffff"/></svg>
+              <span>YouTube</span>
+            </div>
+          </div>
+
+          <!-- RECOMMENDED TILES -->
+          <div class="recommended-grid custom-scroll" id="recommendedCardsContainer">
+            <!-- Dynamic recommended video tiles inserted via JS -->
+          </div>
+        </section>
+
+      </main>
+
+      <!-- BOTTOM AUTOMOTIVE CLIMATE & STATUS BAR -->
+      <footer class="bottom-car-bar">
+        <div class="car-bar-left">
+          <button class="car-sys-btn" id="btnCarHome" title="Inicio / Dashboard">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          </button>
+          <button class="car-sys-btn" id="btnCarBack" title="Atrás">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="car-sys-btn" id="btnCarAppGrid" title="Aplicaciones">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </button>
+        </div>
+
+        <!-- DUAL-ZONE CLIMATE CONTROL -->
+        <div class="car-bar-climate">
+          <div class="climate-zone">
+            <button class="temp-adjust-btn" id="btnTempDownLeft">-</button>
+            <span class="temp-value" id="tempLeft">22.0<span class="temp-unit">°C</span></span>
+            <button class="temp-adjust-btn" id="btnTempUpLeft">+</button>
+          </div>
+
+          <div class="fan-speed-indicator" id="fanIndicator" title="Velocidad del Ventilador">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 12c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z"/><path d="M12 12c0 1.657 1.343 3 3 3s3-1.343 3-3-1.343-3-3-3-3 1.343-3 3z"/><path d="M12 12c-1.657 0-3 1.343-3 3s1.343 3 3 3 3-1.343 3-3-1.343-3-3-3z"/><path d="M12 12c0-1.657-1.343-3-3-3s-3 1.343-3 3 1.343 3 3 3 3-1.343 3-3z"/></svg>
+            <span class="fan-level" id="fanLevelText">3</span>
+          </div>
+
+          <div class="climate-mode-icon" id="climateRecirculation" title="Recirculación de Aire">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+          </div>
+
+          <div class="climate-mode-icon" id="climateAirflow" title="Dirección de Aire">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+
+          <div class="climate-zone">
+            <button class="temp-adjust-btn" id="btnTempDownRight">-</button>
+            <span class="temp-value" id="tempRight">22.0<span class="temp-unit">°C</span></span>
+            <button class="temp-adjust-btn" id="btnTempUpRight">+</button>
+          </div>
+        </div>
+
+        <div class="car-bar-right">
+          <button class="car-sys-btn" id="btnVolumeMute" title="Volumen General">
+            <svg id="iconVolUnmuted" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+            <svg id="iconVolMuted" class="hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+          </button>
+          <div class="master-volume-slider-wrap">
+            <input type="range" id="masterVolumeSlider" min="0" max="100" value="80">
+          </div>
+        </div>
+      </footer>
+
+    </div><!-- /.car-screen-frame -->
+
+    <!-- PHYSICAL BEZEL CONSOLE BUTTONS (CAR DASHBOARD BOTTOM STRIP) -->
+    <div class="car-hardware-bezel">
+      <div class="bezel-left">
+        <button class="bezel-btn" id="hwVolDown">VOL —</button>
+        <button class="bezel-btn" id="hwVolUp">VOL +</button>
+      </div>
+
+      <div class="bezel-center">
+        <button class="bezel-btn bezel-icon-btn" id="hwClimateAc" title="A/C Clima">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </button>
+        <button class="bezel-btn bezel-icon-btn" id="hwCarAir" title="Ventilación">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+        </button>
+        <button class="bezel-hazard-btn" id="hwHazard" title="Luces de Emergencia">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 22 20 2 20"/></svg>
+        </button>
+      </div>
+
+      <div class="bezel-right">
+        <button class="bezel-btn" id="hwMap">MAP</button>
+        <button class="bezel-btn" id="hwNav">NAV</button>
+        <button class="bezel-btn" id="hwFav">★</button>
+        <button class="bezel-btn active" id="hwMedia">MEDIA</button>
+        <button class="bezel-btn" id="hwSetup">SETUP</button>
+      </div>
+    </div>
+  </div><!-- /.car-unit-bezel -->
+
+  <!-- ================= MODALS & POPUPS ================= -->
+
+  <!-- MODAL: ECUALIZADOR PROFESIONAL (10 BANDAS) -->
+  <div class="modal-backdrop hidden" id="modalEqualizer">
+    <div class="modal-dialog eq-dialog">
+      <div class="modal-header">
+        <div class="modal-title-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ba68c8" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+          <h3>ECUALIZADOR GRÁFICO AUTOMOTRIZ</h3>
+        </div>
+        <button class="modal-close-btn" id="btnCloseEqualizer">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- PRESETS SELECTOR -->
+        <div class="eq-presets-bar">
+          <span class="eq-label">PRESET:</span>
+          <div class="presets-pills custom-scroll" id="eqPresetsContainer">
+            <!-- Flat, Rock, Pop, Jazz, Classical, Dance, Bass Boost, Vocal, Electronic, Car, Custom -->
+          </div>
+        </div>
+
+        <!-- 10 SLIDERS -->
+        <div class="eq-sliders-grid" id="eqSlidersGrid">
+          <!-- Populated by JS for 60Hz, 120Hz, 250Hz, 500Hz, 1kHz, 2kHz, 4kHz, 8kHz, 16kHz -->
+        </div>
+
+        <!-- ENHANCERS -->
+        <div class="eq-extra-controls">
+          <div class="eq-toggle-wrap">
+            <label class="switch">
+              <input type="checkbox" id="eqBassBoostToggle" checked>
+              <span class="slider round"></span>
+            </label>
+            <span>BASS BOOST AUTOMOTRIZ</span>
+          </div>
+
+          <div class="eq-toggle-wrap">
+            <label class="switch">
+              <input type="checkbox" id="eqLoudnessToggle" checked>
+              <span class="slider round"></span>
+            </label>
+            <span>LOUDNESS COMPENSATOR</span>
+          </div>
+
+          <button class="btn-secondary" id="btnResetEq">RESETEAR EQ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: AGREGAR LISTA M3U -->
+  <div class="modal-backdrop hidden" id="modalAddM3u">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ba68c8" stroke-width="2"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><circle cx="12" cy="12" r="2"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+          <h3>IMPORTAR LISTA M3U / M3U8</h3>
+        </div>
+        <button class="modal-close-btn" id="btnCloseM3uModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">Introduce una URL remota de lista M3U o carga un archivo local desde almacenamiento interno / USB:</p>
+        
+        <div class="form-group">
+          <label>NOMBRE DE LA LISTA</label>
+          <input type="text" id="inputM3uName" class="form-input" placeholder="Ej: Emisoras Latinas HD">
+        </div>
+
+        <div class="form-group">
+          <label>URL M3U / M3U8</label>
+          <input type="url" id="inputM3uUrl" class="form-input" placeholder="https://ejemplo.com/lista_radio.m3u">
+        </div>
+
+        <div class="form-divider"><span>O CARGA UN ARCHIVO</span></div>
+
+        <div class="file-drop-area" id="m3uFileDrop">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          <p>Seleccionar archivo <strong>.m3u</strong> o <strong>.m3u8</strong></p>
+          <input type="file" id="fileM3uInput" accept=".m3u,.m3u8,text/plain" style="display:none">
+        </div>
+
+        <div class="m3u-actions">
+          <button class="btn-primary purple-btn" id="btnSaveM3u">GUARDAR Y PARSEAR LISTA</button>
+          <button class="btn-secondary" id="btnLoadDefaultM3u">CARGAR LISTA PREDEFINIDA</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: VEHICLE CONTROL MANAGER & CAN BUS (ANDROID AUTO + VOLANTE) -->
+  <div class="modal-backdrop hidden" id="modalVehicleControl">
+    <div class="modal-dialog wide-dialog">
+      <div class="modal-header">
+        <div class="modal-title-row">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#26a69a" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/><line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/><line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/></svg>
+          <h3>VEHICLE CONTROL MANAGER — CAN BUS & VOLANTE</h3>
+        </div>
+        <button class="modal-close-btn" id="btnCloseVehicleModal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="vehicle-tabs-row">
+          <button class="v-tab active" data-vtab="mapping">Mapeo del Volante</button>
+          <button class="v-tab" data-vtab="canbus">Simulador CAN Bus</button>
+          <button class="v-tab" data-vtab="profiles">Perfiles de Vehículo</button>
+          <button class="v-tab" data-vtab="androidauto">Android Auto Mode</button>
+        </div>
+
+        <!-- TAB 1: STEERING WHEEL LEARNING -->
+        <div class="vtab-pane active" id="paneMapping">
+          <div class="learning-header">
+            <div class="learn-status">
+              <span class="status-indicator-dot online"></span>
+              <span>ESTADO: <strong id="learnStatusText">Listo / Conectado</strong></span>
+            </div>
+            <button class="btn-primary" id="btnToggleLearnMode">ACTIVAR MODO APRENDIZAJE</button>
+          </div>
+
+          <div class="key-learn-grid" id="keyLearnGrid">
+            <!-- Populated with commands: VOL+, VOL-, NEXT, PREV, PLAY/PAUSE, MUTE, SOURCE -->
+          </div>
+        </div>
+
+        <!-- TAB 2: CAN BUS LOGS -->
+        <div class="vtab-pane" id="paneCanBus">
+          <div class="can-controls">
+            <span>VELOCIDAD: <strong>500 kbps (High Speed CAN)</strong></span>
+            <button class="btn-secondary" id="btnSimulateCanBurst">Emitir Ráfaga CAN de Prueba</button>
+            <button class="btn-secondary" id="btnClearCanLog">Limpiar Log</button>
+          </div>
+          <div class="can-terminal custom-scroll" id="canBusTerminal">
+            <!-- Live hex CAN messages displayed here -->
+          </div>
+        </div>
+
+        <!-- TAB 3: VEHICLE PROFILES -->
+        <div class="vtab-pane" id="paneProfiles">
+          <p class="profile-info">Selecciona el perfil de comunicación y protocolo de tu automóvil o unidad Android:</p>
+          <div class="profile-cards-grid" id="profileCardsGrid">
+            <!-- Kia, Jeep, Hyundai, Toyota, Honda, Nissan, Generic, Custom -->
+          </div>
+        </div>
+
+        <!-- TAB 4: ANDROID AUTO SIMULATOR -->
+        <div class="vtab-pane" id="paneAndroidAuto">
+          <div class="aa-preview-card">
+            <h4>PROTOCOLO ANDROID AUTO MEDIA BROWSER COMPAT</h4>
+            <p>Emite eventos mediante MediaSession y MediaController compatibles con pantallas Android Auto / Automotive OS.</p>
+            <div class="aa-actions-demo">
+              <button class="btn-primary" id="btnTestVoiceCmd">Simular Comando de Voz: "Siguiente Canción"</button>
+              <button class="btn-secondary" id="btnAaMediaSessionSync">Sincronizar MediaSession</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: CONFIGURACIÓN GENERAL -->
+  <div class="modal-backdrop hidden" id="modalSettings">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-row">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <h3>CONFIGURACIÓN DE CAR MEDIA PRO</h3>
+        </div>
+        <button class="modal-close-btn" id="btnCloseSettings">&times;</button>
+      </div>
+      <div class="modal-body custom-scroll">
+        <div class="settings-section">
+          <h4>APARIENCIA Y TEMA</h4>
+          <div class="setting-item">
+            <label>Tema de Interfaz:</label>
+            <select id="themeSelect" class="form-select">
+              <option value="theme-modern-dark">Modern Dark (Estilo Original)</option>
+              <option value="theme-sport">Sport Red</option>
+              <option value="theme-neon">Cyber Neon</option>
+              <option value="theme-classic">Classic Amber</option>
+              <option value="theme-minimal">Minimal Clean</option>
+            </select>
+          </div>
+          <div class="setting-item">
+            <label>Modo Día/Noche:</label>
+            <select id="dayNightSelect" class="form-select">
+              <option value="auto">Automático por hora (18:30 - 07:00 Noche)</option>
+              <option value="dark">Siempre Oscuro</option>
+              <option value="light">Siempre Claro</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <h4>REPRODUCCIÓN Y AUDIO</h4>
+          <div class="setting-item-toggle">
+            <span>Autorreproducir última emisora al iniciar</span>
+            <input type="checkbox" id="settingAutoplay" checked>
+          </div>
+          <div class="setting-item-toggle">
+            <span>Reconexión automática ante caídas</span>
+            <input type="checkbox" id="settingAutoReconnect" checked>
+          </div>
+          <div class="setting-item-toggle">
+            <span>Auto-Skip a la siguiente si falla stream</span>
+            <input type="checkbox" id="settingAutoSkip" checked>
+          </div>
+        </div>
+
+        <div class="settings-section">
+          <h4>SISTEMA Y VEHÍCULO</h4>
+          <div class="setting-item">
+            <label>Nombre Personalizado de la App:</label>
+            <input type="text" id="settingAppName" class="form-input" value="CAR MEDIA PRO">
+          </div>
+          <div class="setting-item">
+            <label>Vehículo / Protocolo Actual:</label>
+            <span class="badge-tag" id="currentProfileTag">KIA SPORTAGE (CAN HIGH)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATIONS -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- SCRIPTS -->
+  <script src="js/audioEngine.js"></script>
+  <script src="js/visualizer.js"></script>
+  <script src="js/m3uParser.js"></script>
+  <script src="js/radioStations.js"></script>
+  <script src="js/musicPlayer.js"></script>
+  <script src="js/videoPlayer.js"></script>
+  <script src="js/vehicleManager.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

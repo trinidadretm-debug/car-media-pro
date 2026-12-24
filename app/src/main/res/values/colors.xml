@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_cockpit">#08090D</color>
+    <color name="bg_frame">#0D0F17</color>
+    <color name="bg_card">#12141D</color>
+    <color name="neon_purple">#AB47BC</color>
+    <color name="neon_magenta">#D81B60</color>
+    <color name="neon_cyan">#00B0FF</color>
+    <color name="neon_green">#00E676</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9EA7B8</color>
+    <color name="climate_bg">#11141C</color>
+    <color name="bezel_bg">#161822</color>
+</resources>

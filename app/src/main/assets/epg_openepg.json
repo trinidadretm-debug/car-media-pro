@@ -1,0 +1,5391 @@
+{
+"source": "open-epg.com",
+"files": {
+"albania": "https://www.open-epg.com/files/albania.xml.gz",
+"argentina": "https://www.open-epg.com/files/argentina.xml.gz",
+"australia": "https://www.open-epg.com/files/australia.xml.gz",
+"austria": "https://www.open-epg.com/files/austria.xml.gz",
+"belgium": "https://www.open-epg.com/files/belgium.xml.gz",
+"bolivia": "https://www.open-epg.com/files/bolivia.xml.gz",
+"brazil": "https://www.open-epg.com/files/brazil.xml.gz",
+"bulgaria1": "https://www.open-epg.com/files/bulgaria1.xml.gz",
+"bulgaria2": "https://www.open-epg.com/files/bulgaria2.xml.gz",
+"bulgaria4": "https://www.open-epg.com/files/bulgaria4.xml.gz",
+"canada": "https://www.open-epg.com/files/canada.xml.gz",
+"chile1": "https://www.open-epg.com/files/chile1.xml.gz",
+"chile2": "https://www.open-epg.com/files/chile2.xml.gz",
+"china1": "https://www.open-epg.com/files/china1.xml.gz",
+"china3": "https://www.open-epg.com/files/china3.xml.gz",
+"colombia1": "https://www.open-epg.com/files/colombia1.xml.gz",
+"colombia2": "https://www.open-epg.com/files/colombia2.xml.gz",
+"costarica1": "https://www.open-epg.com/files/costarica1.xml.gz",
+"croatia": "https://www.open-epg.com/files/croatia.xml.gz",
+"cyprus2": "https://www.open-epg.com/files/cyprus2.xml.gz",
+"denmark": "https://www.open-epg.com/files/denmark.xml.gz",
+"dominican1": "https://www.open-epg.com/files/dominican1.xml.gz",
+"ecuador1": "https://www.open-epg.com/files/ecuador1.xml.gz",
+"egypt2": "https://www.open-epg.com/files/egypt2.xml.gz",
+"elsalvador1": "https://www.open-epg.com/files/elsalvador1.xml.gz",
+"estonia1": "https://www.open-epg.com/files/estonia1.xml.gz",
+"finland": "https://www.open-epg.com/files/finland.xml.gz",
+"france": "https://www.open-epg.com/files/france.xml.gz",
+"georgia1": "https://www.open-epg.com/files/georgia1.xml.gz",
+"georgia2": "https://www.open-epg.com/files/georgia2.xml.gz",
+"germany": "https://www.open-epg.com/files/germany.xml.gz",
+"greece": "https://www.open-epg.com/files/greece.xml.gz",
+"guatemala": "https://www.open-epg.com/files/guatemala.xml.gz",
+"honduras": "https://www.open-epg.com/files/honduras.xml.gz",
+"hongkong2": "https://www.open-epg.com/files/hongkong2.xml.gz",
+"hungary1": "https://www.open-epg.com/files/hungary1.xml.gz",
+"iceland": "https://www.open-epg.com/files/iceland.xml.gz",
+"india": "https://www.open-epg.com/files/india.xml.gz",
+"indonesia": "https://www.open-epg.com/files/indonesia.xml.gz",
+"ireland": "https://www.open-epg.com/files/ireland.xml.gz",
+"israel": "https://www.open-epg.com/files/israel.xml.gz",
+"italy1": "https://www.open-epg.com/files/italy1.xml.gz",
+"italy2": "https://www.open-epg.com/files/italy2.xml.gz",
+"italy3": "https://www.open-epg.com/files/italy3.xml.gz",
+"ivorycoast1": "https://www.open-epg.com/files/ivorycoast1.xml.gz",
+"jamaica": "https://www.open-epg.com/files/jamaica.xml.gz",
+"kenya1": "https://www.open-epg.com/files/kenya1.xml.gz",
+"latvia1": "https://www.open-epg.com/files/latvia1.xml.gz",
+"latvia2": "https://www.open-epg.com/files/latvia2.xml.gz",
+"lithuania": "https://www.open-epg.com/files/lithuania.xml.gz",
+"malta1": "https://www.open-epg.com/files/malta1.xml.gz",
+"mexico1": "https://www.open-epg.com/files/mexico1.xml.gz",
+"mexico2": "https://www.open-epg.com/files/mexico2.xml.gz",
+"moldova": "https://www.open-epg.com/files/moldova.xml.gz",
+"mongolia1": "https://www.open-epg.com/files/mongolia1.xml.gz",
+"montenegro1": "https://www.open-epg.com/files/montenegro1.xml.gz",
+"morocco1": "https://www.open-epg.com/files/morocco1.xml.gz",
+"netherlands": "https://www.open-epg.com/files/netherlands.xml.gz",
+"newcaledonia1": "https://www.open-epg.com/files/newcaledonia1.xml.gz",
+"newzealand": "https://www.open-epg.com/files/newzealand.xml.gz",
+"nigeria1": "https://www.open-epg.com/files/nigeria1.xml.gz",
+"norway": "https://www.open-epg.com/files/norway.xml.gz",
+"panama1": "https://www.open-epg.com/files/panama1.xml.gz",
+"paraguay1": "https://www.open-epg.com/files/paraguay1.xml.gz",
+"paraguay2": "https://www.open-epg.com/files/paraguay2.xml.gz",
+"peru": "https://www.open-epg.com/files/peru.xml.gz",
+"poland": "https://www.open-epg.com/files/poland.xml.gz",
+"portugal": "https://www.open-epg.com/files/portugal.xml.gz",
+"puertorico2": "https://www.open-epg.com/files/puertorico2.xml.gz",
+"romania": "https://www.open-epg.com/files/romania.xml.gz",
+"russia": "https://www.open-epg.com/files/russia.xml.gz",
+"serbia1": "https://www.open-epg.com/files/serbia1.xml.gz",
+"serbia2": "https://www.open-epg.com/files/serbia2.xml.gz",
+"serbia4": "https://www.open-epg.com/files/serbia4.xml.gz",
+"singapore1": "https://www.open-epg.com/files/singapore1.xml.gz",
+"slovakia1": "https://www.open-epg.com/files/slovakia1.xml.gz",
+"slovakia2": "https://www.open-epg.com/files/slovakia2.xml.gz",
+"slovakia3": "https://www.open-epg.com/files/slovakia3.xml.gz",
+"slovenia": "https://www.open-epg.com/files/slovenia.xml.gz",
+"southafrica1": "https://www.open-epg.com/files/southafrica1.xml.gz",
+"spain": "https://www.open-epg.com/files/spain.xml.gz",
+"sweden3": "https://www.open-epg.com/files/sweden3.xml.gz",
+"sweden4": "https://www.open-epg.com/files/sweden4.xml.gz",
+"switzerland2": "https://www.open-epg.com/files/switzerland2.xml.gz",
+"switzerland3": "https://www.open-epg.com/files/switzerland3.xml.gz",
+"taiwan1": "https://www.open-epg.com/files/taiwan1.xml.gz",
+"thailand2": "https://www.open-epg.com/files/thailand2.xml.gz",
+"turkey1": "https://www.open-epg.com/files/turkey1.xml.gz",
+"turkey2": "https://www.open-epg.com/files/turkey2.xml.gz",
+"turkey3": "https://www.open-epg.com/files/turkey3.xml.gz",
+"turkey4": "https://www.open-epg.com/files/turkey4.xml.gz",
+"turkey5": "https://www.open-epg.com/files/turkey5.xml.gz",
+"uganda1": "https://www.open-epg.com/files/uganda1.xml.gz",
+"ukraine": "https://www.open-epg.com/files/ukraine.xml.gz",
+"unitedkingdom": "https://www.open-epg.com/files/unitedkingdom.xml.gz",
+"unitedstates1": "https://www.open-epg.com/files/unitedstates1.xml.gz",
+"unitedstates10": "https://www.open-epg.com/files/unitedstates10.xml.gz",
+"unitedstates11": "https://www.open-epg.com/files/unitedstates11.xml.gz",
+"unitedstates2": "https://www.open-epg.com/files/unitedstates2.xml.gz",
+"unitedstates3": "https://www.open-epg.com/files/unitedstates3.xml.gz",
+"unitedstates4": "https://www.open-epg.com/files/unitedstates4.xml.gz",
+"unitedstates5": "https://www.open-epg.com/files/unitedstates5.xml.gz",
+"unitedstates7": "https://www.open-epg.com/files/unitedstates7.xml.gz",
+"unitedstates8": "https://www.open-epg.com/files/unitedstates8.xml.gz",
+"unitedstates9": "https://www.open-epg.com/files/unitedstates9.xml.gz",
+"uzbekistan1": "https://www.open-epg.com/files/uzbekistan1.xml.gz",
+"venezuela1": "https://www.open-epg.com/files/venezuela1.xml.gz",
+"vietnam1": "https://www.open-epg.com/files/vietnam1.xml.gz"
+},
+"channels": {
+"10TV.in": [
+"india",
+"10TV.in"
+],
+"13T.cl": [
+"chile2",
+"T13 En Vivo.cl"
+],
+"1KZNTV.za": [
+"southafrica1",
+"1 KZN.za"
+],
+"1TV.ge": [
+"georgia1",
+"1 Канал.ge"
+],
+"1TwenteTV.nl": [
+"netherlands",
+"1Twente.nl"
+],
+"24News.in": [
+"india",
+"News24.in"
+],
+"2TV.ge": [
+"georgia1",
+"რუსთავი 2.ge"
+],
+"2TV.lt": [
+"lithuania",
+"2TV.lt"
+],
+"2x2.ru": [
+"russia",
+"2x2.ru"
+],
+"360.ru": [
+"russia",
+"360.ru"
+],
+"366TV.ua": [
+"ukraine",
+"366.ua"
+],
+"3CatInfo.es": [
+"spain",
+"3CatInfo.es"
+],
+"3HD.th": [
+"thailand2",
+"3HD.th"
+],
+"3sat.de": [
+"germany",
+"3sat.de"
+],
+"48Hours.us": [
+"unitedstates9",
+"48 Hours.us"
+],
+"4E.gr": [
+"greece",
+"4E.gr"
+],
+"4FunKids.pl": [
+"poland",
+"4FUNKIDS.pl"
+],
+"4everMusic.ua": [
+"ukraine",
+"4everMusic.ua"
+],
+"6sotok.ua": [
+"ukraine",
+"6sotok.ua"
+],
+"6ter.fr": [
+"france",
+"6ter.fr"
+],
+"7Info.ci": [
+"ivorycoast1",
+"7INFO.ci"
+],
+"7TV.es": [
+"spain",
+"La7.es"
+],
+"7TV.hu": [
+"hungary1",
+"7.TV.hu"
+],
+"99TV.in": [
+"india",
+"99TV.in"
+],
+"9XM.in": [
+"india",
+"9XM.in"
+],
+"A1TV.nl": [
+"netherlands",
+"A1TV.nl"
+],
+"A24.ar": [
+"argentina",
+"A24.ar"
+],
+"A2CNN.al": [
+"albania",
+"A2CNN.al"
+],
+"A7TV.ro": [
+"romania",
+"A7TV.ro"
+],
+"ABC.us": [
+"unitedstates7",
+"ABC.us"
+],
+"ABCTVParaguay.py": [
+"paraguay2",
+"ABC TV.py"
+],
+"ABPAnanda.in": [
+"india",
+"ABPAnanda.in"
+],
+"ABPAsmita.in": [
+"india",
+"ABPAsmita.in"
+],
+"ABPGanga.in": [
+"india",
+"ABPGanga.in"
+],
+"ABPMajha.in": [
+"india",
+"ABPMajha.in"
+],
+"ABPNews.in": [
+"india",
+"ABPNews.in"
+],
+"ABPSanjha.in": [
+"india",
+"ABPSanjha.in"
+],
+"ADN40.mx": [
+"mexico1",
+"adn40.mx"
+],
+"AMGTV.us": [
+"unitedstates11",
+"AMG TV.us"
+],
+"ANBNews.in": [
+"india",
+"ANBNEWS.in"
+],
+"ANTV.ve": [
+"venezuela1",
+"ANTV.ve"
+],
+"APunt.es": [
+"spain",
+"APunt.es"
+],
+"ART.ru": [
+"russia",
+"Art.ru"
+],
+"ARTV.pt": [
+"portugal",
+"ARTV.pt"
+],
+"AT5.nl": [
+"netherlands",
+"AT5.nl"
+],
+"ATNSamachar.in": [
+"india",
+"ATNSamachar.in"
+],
+"ATR.ua": [
+"ukraine",
+"ATR.ua"
+],
+"ATV.hu": [
+"hungary1",
+"ATV (HD).hu"
+],
+"ATVSur.pe": [
+"peru",
+"AtvSur.pe"
+],
+"AWE.us": [
+"unitedstates7",
+"AWE.us"
+],
+"AXN.br": [
+"brazil",
+"AXN.br"
+],
+"AXNBlack.pl": [
+"poland",
+"AXNBlack.pl"
+],
+"AXNMovies.pt": [
+"portugal",
+"AXNMovies.pt"
+],
+"AXNPoland.pl": [
+"poland",
+"AXN.pl"
+],
+"AXNSpin.pl": [
+"poland",
+"AXNSpin.pl"
+],
+"AXNWhite.pl": [
+"poland",
+"AXNWhite.pl"
+],
+"AXSTV.us": [
+"unitedstates7",
+"AXS.us"
+],
+"AajTak.in": [
+"india",
+"AajTak.in"
+],
+"AakaashAath.in": [
+"india",
+"AakaashAath.in"
+],
+"Aastha.in": [
+"india",
+"Aastha.in"
+],
+"AasthaBhajan.in": [
+"india",
+"AasthaBhajan.in"
+],
+"AasthaGujarati.in": [
+"india",
+"AasthaGujarati.in"
+],
+"AasthaKannada.in": [
+"india",
+"AasthaKannada.in"
+],
+"AasthaTelugu.in": [
+"india",
+"AasthaTelugu.in"
+],
+"Acasa.ro": [
+"romania",
+"Acasa.ro"
+],
+"AcasaGold.ro": [
+"romania",
+"AcasaGold.ro"
+],
+"Action24.gr": [
+"greece",
+"Action24.gr"
+],
+"ActiveFamily.pl": [
+"poland",
+"ActiveFamily.pl"
+],
+"Actualidad360.es": [
+"spain",
+"Actualidad360.es"
+],
+"AdultSwimLatinAmerica.us": [
+"unitedstates7",
+"Adult Swim.us"
+],
+"AeolosTV.gr": [
+"greece",
+"AEOLOS.gr"
+],
+"Afontovo.ru": [
+"russia",
+"Afontovo.ru"
+],
+"Africa24.fr": [
+"france",
+"Africa24.fr"
+],
+"AgroMais.br": [
+"brazil",
+"AgroMais.br"
+],
+"AkhonKolkata.in": [
+"india",
+"AkhonKolkata.in"
+],
+"AkiliKids.ke": [
+"kenya1",
+"Akili Kids.ke"
+],
+"AlMaghribia.ma": [
+"morocco1",
+"Almaghribia.ma"
+],
+"AlankarTV.in": [
+"india",
+"Alankar.in"
+],
+"AlephBusiness.ro": [
+"romania",
+"AlephBusiness.ro"
+],
+"AlephNews.ro": [
+"romania",
+"AlephNews.ro"
+],
+"AlertTV.gr": [
+"greece",
+"ALERT.gr"
+],
+"AlexBerlin.de": [
+"germany",
+"ALEXBerlin.de"
+],
+"AllegroHD.ar": [
+"argentina",
+"Allegro.ar"
+],
+"AlphaTV.gr": [
+"greece",
+"Alpha.gr"
+],
+"AmazonSat.br": [
+"brazil",
+"AmazonSat.br"
+],
+"AmediaHit.ru": [
+"russia",
+"AmediaHit.ru"
+],
+"AmericasNextTopModel.us": [
+"unitedstates9",
+"America's Next Top Model.us"
+],
+"AnandaBarta.in": [
+"india",
+"AnandaBarta.in"
+],
+"Andromeda.us": [
+"unitedstates9",
+"Andromeda.us"
+],
+"AngerManagementChannel.us": [
+"unitedstates9",
+"Anger Management.us"
+],
+"Ani.ru": [
+"russia",
+"Ani.ru"
+],
+"AnimalPlanet.hu": [
+"hungary1",
+"Animal Planet (HD).hu"
+],
+"AnimalPlanet.in": [
+"india",
+"AnimalPlanet.in"
+],
+"Antena3CNN.ro": [
+"romania",
+"Antena3CNN.ro"
+],
+"AntenaHD.pl": [
+"poland",
+"Antena.pl"
+],
+"AnthonyBourdainPartsUnknown.us": [
+"unitedstates9",
+"Anthony Bourdain: Parts Unknown.us"
+],
+"AntikInfoTV.sk": [
+"slovakia2",
+"Antik Info TV.sk"
+],
+"AntiquesRoadshowUK.us": [
+"unitedstates9",
+"Antiques Road Show UK.us"
+],
+"ApostolTV.hu": [
+"hungary1",
+"Apostol TV.hu"
+],
+"Aqlvoy.uz": [
+"uzbekistan1",
+"Aqlvoy.uz"
+],
+"AreWeThereYet?.us": [
+"unitedstates9",
+"Are We There Yet?.us"
+],
+"Arena4.hu": [
+"hungary1",
+"Arena4 (HD).hu"
+],
+"ArenaSport1.sk": [
+"slovakia2",
+"Arena Sport 1.sk"
+],
+"ArenaSport1Premium.rs": [
+"serbia2",
+"Arena Sport Premium 1.rs"
+],
+"ArenaSport2.sk": [
+"slovakia2",
+"Arena Sport 2.sk"
+],
+"ArgentinisimaSatelital.ar": [
+"argentina",
+"ArgentinisimaSatelital.ar"
+],
+"ArgusNews.in": [
+"india",
+"ArgusNews.in"
+],
+"Aris24.ru": [
+"russia",
+"Aris24.ru"
+],
+"Arryadia.ma": [
+"morocco1",
+"Arryadia.ma"
+],
+"Arsenal.ru": [
+"russia",
+"Arsenal.ru"
+],
+"Arte1.br": [
+"brazil",
+"Arte1.br"
+],
+"AsianBox.mn": [
+"mongolia1",
+"AsianBox.mn"
+],
+"AsianNews.in": [
+"india",
+"AsianNews.in"
+],
+"Asianet.in": [
+"india",
+"Asianet..in"
+],
+"AsianetMovies.in": [
+"india",
+"AsianetMovies.in"
+],
+"AsianetNews.in": [
+"india",
+"AsianetNews.in"
+],
+"AssamTalks.in": [
+"india",
+"AssamTalks.in"
+],
+"AtlantaChannel.us": [
+"unitedstates11",
+"ION (WPXA) Rome (Atlanta), GA HD.us"
+],
+"Avers.ua": [
+"ukraine",
+"Avers.ua"
+],
+"Avto24.ru": [
+"russia",
+"Avto24.ru"
+],
+"AwakeningTV.in": [
+"india",
+"Awakening.in"
+],
+"AzCinema.mx": [
+"mexico2",
+"AZ CINEMA.mx"
+],
+"AztecaUno.mx": [
+"mexico2",
+"AZTECA UNO.mx"
+],
+"B1.ro": [
+"romania",
+"B1TV.ro"
+],
+"BBCNews.uk": [
+"unitedkingdom",
+"BBCNews.uk"
+],
+"BFM2.fr": [
+"france",
+"BFM2.fr"
+],
+"BFMBusiness.fr": [
+"france",
+"BFMBusiness.fr"
+],
+"BFMDICIHauteProvence.fr": [
+"france",
+"BFMDICIHauteProvence.fr"
+],
+"BFMGrandLille.fr": [
+"france",
+"BFMGrandLille.fr"
+],
+"BFMGrandLittoral.fr": [
+"france",
+"BFMGrandLittoral.fr"
+],
+"BFMLyon.fr": [
+"france",
+"BFMLyon.fr"
+],
+"BFMMarseille.fr": [
+"france",
+"BFMMarseille.fr"
+],
+"BFMNormandie.fr": [
+"france",
+"BFMNormandie.fr"
+],
+"BMGTV.ge": [
+"georgia1",
+"BMG.ge"
+],
+"BNT1.bg": [
+"bulgaria4",
+"BNT1 (БНТ1).bg"
+],
+"BNT2.bg": [
+"bulgaria4",
+"BNT2 (БНТ2).bg"
+],
+"BNT3.bg": [
+"bulgaria4",
+"BNT3 (БНТ3).bg"
+],
+"BNT4.bg": [
+"bulgaria4",
+"BNT4 (БНТ4).bg"
+],
+"BOXTV.bg": [
+"bulgaria2",
+"BOX TV HD.bg"
+],
+"BR6TV.nl": [
+"netherlands",
+"BR6TV.nl"
+],
+"BRIDGE.ru": [
+"russia",
+"Bridge.ru"
+],
+"BRIDGEClassic.ru": [
+"russia",
+"BridgeClassic.ru"
+],
+"BRIDGEDeluxe.ru": [
+"russia",
+"BridgeDeluxe.ru"
+],
+"BRIDGEHits.ru": [
+"russia",
+"BridgeHits.ru"
+],
+"BRIDGERock.ru": [
+"russia",
+"BridgeRock.ru"
+],
+"BRKNews.in": [
+"india",
+"BRKNews.in"
+],
+"BSTV.in": [
+"india",
+"BSTV.in"
+],
+"BTV.id": [
+"indonesia",
+"BTV.id"
+],
+"BTV.lt": [
+"lithuania",
+"BTV.lt"
+],
+"BVG.in": [
+"india",
+"BVG.in"
+],
+"BVN.nl": [
+"netherlands",
+"BVN.nl"
+],
+"BX1.be": [
+"belgium",
+"Bx1.be"
+],
+"BabyTV.uk": [
+"unitedkingdom",
+"BabyTV.uk"
+],
+"BabyTime.ru": [
+"russia",
+"BabyTime.ru"
+],
+"BalatonTV.hu": [
+"hungary1",
+"Balaton TV.hu"
+],
+"BandNews.br": [
+"brazil",
+"BandNews.br"
+],
+"BandSports.br": [
+"brazil",
+"BandSports.br"
+],
+"BanglaJago.in": [
+"india",
+"BanglaJago.in"
+],
+"BansalNews.in": [
+"india",
+"BansalNews.in"
+],
+"BarRescue.us": [
+"unitedstates9",
+"Bar Rescue.us"
+],
+"Baywatch.us": [
+"unitedstates9",
+"Baywatch.us"
+],
+"Belgorod24.ru": [
+"russia",
+"Belgorod24.ru"
+],
+"BenieTV.ci": [
+"ivorycoast1",
+"BENIE TV.ci"
+],
+"BerksCommunityTV.us": [
+"unitedstates11",
+"Berks Community TV HD.us"
+],
+"BestTV.gr": [
+"greece",
+"BEST.gr"
+],
+"BestofDrPhil.us": [
+"unitedstates9",
+"Best of Dr. Phil.us"
+],
+"BestofTheDrewBarrymoreShow.us": [
+"unitedstates9",
+"Best of The Drew Barrymore Show.us"
+],
+"BethelTV.pe": [
+"peru",
+"Bethel.pe"
+],
+"BeverlyHillbillies.us": [
+"unitedstates9",
+"The Beverly Hillbillies.us"
+],
+"BhaktiDhara.in": [
+"india",
+"BhaktiDhara.in"
+],
+"BhaktiSagar.in": [
+"india",
+"Bhaktisagar.in"
+],
+"Bharat24.in": [
+"india",
+"Bharat24.in"
+],
+"BharatExpress.in": [
+"india",
+"BharatExpress.in"
+],
+"BharatSamachar.in": [
+"india",
+"BharatSamachar.in"
+],
+"BharatUpdate.in": [
+"india",
+"BharatUpdate.in"
+],
+"BhojpuriCinema.in": [
+"india",
+"BhojpuriCinema.in"
+],
+"BigMagic.in": [
+"india",
+"BIGMagic.in"
+],
+"Black.ua": [
+"ukraine",
+"Black.ua"
+],
+"BlueSkyTV.gr": [
+"greece",
+"BlueSky.gr"
+],
+"Bobleponge.us": [
+"unitedstates9",
+"Bob l'éponge.us"
+],
+"Boing.it": [
+"italy1",
+"Boing.it"
+],
+"Bolajon.uz": [
+"uzbekistan1",
+"Bolajon.uz"
+],
+"Bollywood.ru": [
+"russia",
+"Bollywood.ru"
+],
+"Bolt.ru": [
+"russia",
+"Bolt.ru"
+],
+"Bonanza.us": [
+"unitedstates9",
+"Bonanza.us"
+],
+"BondiRescue.us": [
+"unitedstates9",
+"Bondi Rescue.us"
+],
+"BoxKidsTV.br": [
+"brazil",
+"BoxKids.br"
+],
+"BulgariaOnAir.bg": [
+"bulgaria4",
+"Bulgaria ON AIR (България Он Еър).bg"
+],
+"C1.mn": [
+"mongolia1",
+"C1.mn"
+],
+"CBNNews.us": [
+"unitedstates1",
+"CBNNEWS.us"
+],
+"CBS.us": [
+"unitedstates7",
+"CBS.us"
+],
+"CBSNews247.us": [
+"unitedstates9",
+"CBS News 24/7.us"
+],
+"CBeebies.pl": [
+"poland",
+"CBEEBIES.pl"
+],
+"CCTV14.cn": [
+"china1",
+"CCTV-14 少儿.cn"
+],
+"CCTV17.cn": [
+"china3",
+"CCTV17.cn"
+],
+"CMTV.us": [
+"unitedstates1",
+"CMTV.us"
+],
+"CNBCAsia.sg": [
+"singapore1",
+"CNBC Asia HD.sg"
+],
+"CNNInternational.us": [
+"unitedstates7",
+"CNN International.us"
+],
+"CNNNews18.in": [
+"india",
+"CNNNews18..in"
+],
+"CNNPortugal.pt": [
+"portugal",
+"CNN.pt"
+],
+"CNNenEspanol.us": [
+"unitedstates3",
+"CNN Español (3110).us"
+],
+"CNews.fr": [
+"france",
+"CNews.fr"
+],
+"CP24.ca": [
+"canada",
+"CP24HD.ca"
+],
+"CStar.fr": [
+"france",
+"CStar.fr"
+],
+"CVREnglish.in": [
+"india",
+"CVREnglish.in"
+],
+"CVRHealth.in": [
+"india",
+"CVRHealth.in"
+],
+"CVRNews.in": [
+"india",
+"CVRNews.in"
+],
+"CVROMSpiritual.in": [
+"india",
+"CVROMSpiritual.in"
+],
+"CW.us": [
+"unitedstates7",
+"The CW.us"
+],
+"CaMauTV.vn": [
+"vietnam1",
+"Cà Mau.vn"
+],
+"CanThoTV.vn": [
+"vietnam1",
+"Cần Thơ TV.vn"
+],
+"Canal10.sv": [
+"elsalvador1",
+"Canal 10.sv"
+],
+"Canal11.cr": [
+"costarica1",
+"Canal 11 de Costa Rica.cr"
+],
+"Canal11.hn": [
+"honduras",
+"Canal11.hn"
+],
+"Canal26.ar": [
+"argentina",
+"Canal26.ar"
+],
+"Canal3.gt": [
+"guatemala",
+"Canal3.gt"
+],
+"Canal4.cr": [
+"costarica1",
+"Canal 4 de Costa Rica.cr"
+],
+"Canal7.dr": [
+"dominican1",
+"Canal 7 de Antena Latina (República Dominicana).do"
+],
+"Canal9BioBioTelevision.cl": [
+"chile1",
+"Canal 9 Bío Bío.cl"
+],
+"CanalCapital.co": [
+"colombia1",
+"Canal Capital.co"
+],
+"CanalCongreso.co": [
+"colombia2",
+"CANAL CONGRESO.co"
+],
+"CanalFutura.br": [
+"brazil",
+"Futura.br"
+],
+"CanalI.ve": [
+"venezuela1",
+"CANAL I.ve"
+],
+"CanalIPe.pe": [
+"peru",
+"IPe.pe"
+],
+"CanalISB.cl": [
+"chile1",
+"ISB TV.cl"
+],
+"CanalOnce.mx": [
+"mexico1",
+"Canal Once.mx"
+],
+"CanalTRO.co": [
+"colombia1",
+"Canal TRO.co"
+],
+"CanalTROPlus.co": [
+"colombia1",
+"Canal TRO.co"
+],
+"CanalUOL.br": [
+"brazil",
+"UOL.br"
+],
+"CaoBangTV.vn": [
+"vietnam1",
+"Cao Bằng TV.vn"
+],
+"CapeTownTV.za": [
+"southafrica1",
+"Cape Town TV.za"
+],
+"Carac2.ch": [
+"switzerland3",
+"CARAC 2.ch"
+],
+"Carac4.ch": [
+"switzerland3",
+"CARAC 4.ch"
+],
+"Carac5.ch": [
+"switzerland3",
+"CARAC 5.ch"
+],
+"CartoonClassics.ru": [
+"russia",
+"CartoonClassics.ru"
+],
+"CartoonNetwork.in": [
+"india",
+"CartoonNetwork.in"
+],
+"CartoonNetworkHDPlus.in": [
+"india",
+"CartoonNetwork.in"
+],
+"Cartoonito.it": [
+"italy2",
+"Cartoonito.it"
+],
+"CatholicFaithNetwork.us": [
+"unitedstates7",
+"Catholic Faith Network.us"
+],
+"CentralTV.mn": [
+"mongolia1",
+"Central TV.mn"
+],
+"Channel10.us": [
+"unitedstates3",
+"HSN - Home Shopping Network (10).us"
+],
+"Channel13.il": [
+"israel",
+"channel13.il"
+],
+"Channel24.ua": [
+"ukraine",
+"Channel24.ua"
+],
+"Channel44.au": [
+"australia",
+"Channel44.au"
+],
+"Channel5.th": [
+"thailand2",
+"TV5 HD.th"
+],
+"Channel5.ua": [
+"ukraine",
+"Channel5.ua"
+],
+"Channel8.ua": [
+"ukraine",
+"Channel8.ua"
+],
+"ChannelDivya.in": [
+"india",
+"Divya.in"
+],
+"Charge!.us": [
+"unitedstates7",
+"Charge!.us"
+],
+"Che.ru": [
+"russia",
+"Che.ru"
+],
+"Cheers.us": [
+"unitedstates9",
+"Cheers.us"
+],
+"ChileVision.cl": [
+"chile1",
+"Chilevisión.cl"
+],
+"Chithiram.in": [
+"india",
+"Chithiram.in"
+],
+"CiftciTV.tr": [
+"turkey3",
+"ÇİFTÇİ TV.tr"
+],
+"CineFriki.es": [
+"spain",
+"CineFriki.es"
+],
+"CineLatino.mx": [
+"mexico2",
+"CINE LATINO.mx"
+],
+"CineSony.us": [
+"unitedstates10",
+"Cine Sony Television.us"
+],
+"CineWestern.es": [
+"spain",
+"CineWestern.es"
+],
+"Cinecanal.dr": [
+"unitedstates11",
+"Cinecanal HD.us"
+],
+"Cinema.mn": [
+"mongolia1",
+"Cinema HD.mn"
+],
+"Cinema.ru": [
+"russia",
+"Cinema.ru"
+],
+"Circle.us": [
+"unitedstates7",
+"Circle.us"
+],
+"CityTV.bg": [
+"bulgaria2",
+"City TV HD.bg"
+],
+"Clan.es": [
+"spain",
+"Clan.es"
+],
+"ClanInternacional.es": [
+"spain",
+"Clan.es"
+],
+"ClaroTV.dr": [
+"mexico2",
+"CLAROSPORTS.mx"
+],
+"ClassicMusic.ru": [
+"russia",
+"ClassicMusic.ru"
+],
+"ClassicTVComedy.us": [
+"unitedstates9",
+"Classic TV Comedy.us"
+],
+"ColorVision.do": [
+"dominican1",
+"Canal 9 de Color Visión (República Dominicana).do"
+],
+"Colors.in": [
+"india",
+"Colors.in"
+],
+"ColorsGujarati.in": [
+"india",
+"ColorsGujarati.in"
+],
+"ColorsInfinity.in": [
+"india",
+"ColorsInfinity.in"
+],
+"ColorsKannada.in": [
+"india",
+"ColorsKannada.in"
+],
+"ColorsMarathi.in": [
+"india",
+"ColorsMarathi.in"
+],
+"ColorsSuper.in": [
+"india",
+"ColorsSUPER.in"
+],
+"ColorsTamil.in": [
+"india",
+"ColorsTamil.in"
+],
+"ComedyCentral.it": [
+"italy1",
+"Comedy Central.it"
+],
+"ComedyCentralAnimation.us": [
+"unitedstates9",
+"Comedy Central Animation.us"
+],
+"ConcertChannel.dr": [
+"unitedstates11",
+"Concert Channel HD.us"
+],
+"ContinentE.ua": [
+"ukraine",
+"ContinentE.ua"
+],
+"Cops.us": [
+"unitedstates9",
+"COPS.us"
+],
+"CourtTV.us": [
+"unitedstates7",
+"Court TV.us"
+],
+"Create.us": [
+"unitedstates7",
+"Create.us"
+],
+"Cristovision.co": [
+"colombia1",
+"Cristovisión.co"
+],
+"DDGirnar.in": [
+"india",
+"DDGirnar.in"
+],
+"DDGoa.in": [
+"india",
+"DDGOA.in"
+],
+"DDHaryana.in": [
+"india",
+"DDHaryana.in"
+],
+"DDJharkhand.in": [
+"india",
+"DDJharkhand.in"
+],
+"DDKashir.in": [
+"india",
+"DDKashir.in"
+],
+"DDKisan.in": [
+"india",
+"DDKisan.in"
+],
+"DDMadhyaPradesh.in": [
+"india",
+"DDMadhyaPradesh.in"
+],
+"DDMalayalam.in": [
+"india",
+"DDMalayalam.in"
+],
+"DDManipur.in": [
+"india",
+"DDManipur.in"
+],
+"DDMeghalaya.in": [
+"india",
+"DDMEGHALAYA.in"
+],
+"DDMizoram.in": [
+"india",
+"DDMIZORAM.in"
+],
+"DDNagaland.in": [
+"india",
+"DDNAGALAND.in"
+],
+"DDNational.in": [
+"india",
+"DDNational.in"
+],
+"DDNews.in": [
+"india",
+"DDNews.in"
+],
+"DDPunjabi.in": [
+"india",
+"DDPunjabi.in"
+],
+"DDRajasthan.in": [
+"india",
+"DDRajasthan.in"
+],
+"DDSahyadri.in": [
+"india",
+"DDSahyadri.in"
+],
+"DDSaptagiri.in": [
+"india",
+"DDSaptagiri.in"
+],
+"DDSports.in": [
+"india",
+"DDSports.in"
+],
+"DDTamil.in": [
+"india",
+"DDTAMIL.in"
+],
+"DDTripura.in": [
+"india",
+"DDTripura.in"
+],
+"DDUrdu.in": [
+"india",
+"DDUrdu.in"
+],
+"DDUttarakhand.in": [
+"india",
+"DDUttarakhand.in"
+],
+"DDYadagiri.in": [
+"india",
+"DDYadagiri.in"
+],
+"DLTV1.th": [
+"thailand2",
+"DLTV 1.th"
+],
+"DLTV10.th": [
+"thailand2",
+"DLTV 10.th"
+],
+"DLTV11.th": [
+"thailand2",
+"DLTV 11.th"
+],
+"DLTV12.th": [
+"thailand2",
+"DLTV 12.th"
+],
+"DLTV13.th": [
+"thailand2",
+"DLTV 13.th"
+],
+"DLTV14.th": [
+"thailand2",
+"DLTV 14.th"
+],
+"DLTV15.th": [
+"thailand2",
+"DLTV 15.th"
+],
+"DLTV2.th": [
+"thailand2",
+"DLTV 2.th"
+],
+"DLTV3.th": [
+"thailand2",
+"DLTV 3.th"
+],
+"DLTV4.th": [
+"thailand2",
+"DLTV 4.th"
+],
+"DLTV5.th": [
+"thailand2",
+"DLTV 5.th"
+],
+"DLTV6.th": [
+"thailand2",
+"DLTV 6.th"
+],
+"DLTV7.th": [
+"thailand2",
+"DLTV 7.th"
+],
+"DLTV8.th": [
+"thailand2",
+"DLTV 8.th"
+],
+"DLTV9.th": [
+"thailand2",
+"DLTV 9.th"
+],
+"DMAX.de": [
+"germany",
+"DMAX.de"
+],
+"DMF.de": [
+"germany",
+"DMF.de"
+],
+"DMSat.rs": [
+"serbia1",
+"DM SAT.rs"
+],
+"DNN.in": [
+"india",
+"DNN.in"
+],
+"DSTV.bg": [
+"bulgaria2",
+"DSTV.bg"
+],
+"DW.de": [
+"germany",
+"DW.de"
+],
+"DaVinci.ru": [
+"russia",
+"DaVinci.ru"
+],
+"Dacha.ua": [
+"ukraine",
+"Dacha.ua"
+],
+"DakLakTV.vn": [
+"vietnam1",
+"DakLak TV.vn"
+],
+"Dangal2.in": [
+"india",
+"Dangal2.in"
+],
+"DangalTV.in": [
+"india",
+"Dangal.in"
+],
+"Darshan24.in": [
+"india",
+"Darshan24.in"
+],
+"DarshanaTV.in": [
+"india",
+"DARSHANA.in"
+],
+"DasErste.de": [
+"germany",
+"DasErste.de"
+],
+"DasturxonTV.uz": [
+"uzbekistan1",
+"Dasturxon-TV.uz"
+],
+"DaystarTV.us": [
+"unitedstates7",
+"Daystar.us"
+],
+"DealorNoDeal.us": [
+"unitedstates9",
+"Deal or no Deal.us"
+],
+"DeejayTV.it": [
+"italy1",
+"Deejay TV.it"
+],
+"Degrassi.us": [
+"unitedstates9",
+"Degrassi.us"
+],
+"DeluxeLounge.de": [
+"germany",
+"DELUXELOUNGE.de"
+],
+"DeluxeMusic.de": [
+"germany",
+"DELUXEMUSIC.de"
+],
+"DeluxeRap.de": [
+"germany",
+"DELUXERAP.de"
+],
+"DhoomMusic.in": [
+"india",
+"DhoomMusic.in"
+],
+"DiTV.se": [
+"sweden4",
+"Di TV HD.se"
+],
+"Digi24.ro": [
+"romania",
+"Digi24.ro"
+],
+"DikhTV.hu": [
+"hungary1",
+"Dikh TV (HD).hu"
+],
+"Dikij.ru": [
+"russia",
+"Dikij.ru"
+],
+"DiscoveryAsiaTaiwan.tw": [
+"taiwan1",
+"Discovery Asia.tw"
+],
+"DiscoveryChannel.hu": [
+"hungary1",
+"Discovery Channel (HD).hu"
+],
+"DiscoveryKids.in": [
+"india",
+"DiscoveryKids.in"
+],
+"DiscoveryScience.in": [
+"india",
+"DiscoveryScience.in"
+],
+"DiscoveryTurbo.in": [
+"india",
+"DiscoveryTurbo.in"
+],
+"DiscoveryTurbo.it": [
+"italy3",
+"Discovery Turbo.it"
+],
+"DiscoveryTurboLatinAmerica.us": [
+"unitedstates5",
+"Discovery Turbo HD.us"
+],
+"DisneyChannel.dr": [
+"dominican1",
+"Canal Disney Channel (República Dominicana).do"
+],
+"DisneyChannel.hu": [
+"hungary1",
+"Disney Channel.hu"
+],
+"DisneyChannelLatinAmerica.ar": [
+"dominican1",
+"Canal Disney Channel (República Dominicana).do"
+],
+"DisneyJunior.us": [
+"unitedstates5",
+"Disney Junior.us"
+],
+"DisneyXD.pl": [
+"poland",
+"DisneyXD.pl"
+],
+"DivyavaniTV.in": [
+"india",
+"DivyaVani.in"
+],
+"DocMartin.us": [
+"unitedstates9",
+"Doc Martin.us"
+],
+"Doctor.ru": [
+"russia",
+"Doctor.ru"
+],
+"DoctorWhoClassic.us": [
+"unitedstates9",
+"Doctor Who Classic.us"
+],
+"DocuBayTV.in": [
+"india",
+"DocuBay.in"
+],
+"DogtheBountyHunter.us": [
+"unitedstates9",
+"Dog The Bounty Hunter.us"
+],
+"Dokusat.de": [
+"germany",
+"DOKUSAT.de"
+],
+"DomashnieZhivotnye.ru": [
+"russia",
+"DomashnieZhivotnye.ru"
+],
+"Domkino.ru": [
+"russia",
+"DomKino.ru"
+],
+"DomkinoPremium.ru": [
+"russia",
+"DomKinoPremium.ru"
+],
+"DoraTV.us": [
+"unitedstates9",
+"Dora TV.us"
+],
+"Dorama.ru": [
+"russia",
+"Dorama.ru"
+],
+"DostTV.tr": [
+"turkey5",
+"DOST TV.tr"
+],
+"Drive.ru": [
+"russia",
+"Drive.ru"
+],
+"DuckDynasty.us": [
+"unitedstates9",
+"Duck Dynasty.us"
+],
+"DumDum.br": [
+"brazil",
+"Dumdum.br"
+],
+"Duna.hu": [
+"hungary1",
+"Duna TV (HD).hu"
+],
+"DunaWorld.hu": [
+"hungary1",
+"Duna World (HD).hu"
+],
+"Dunyoboylab.uz": [
+"uzbekistan1",
+"Dunyo bo`ylab HD.uz"
+],
+"Dushevnoe.ru": [
+"russia",
+"Dushevnoe.ru"
+],
+"E24.in": [
+"india",
+"E24.in"
+],
+"EKids.bg": [
+"bulgaria1",
+"EKids.bg"
+],
+"ERTCosmosCyprus.cy": [
+"cyprus2",
+"ERT Cosmos.cy"
+],
+"ESNETV.us": [
+"unitedstates1",
+"ESNE.us"
+],
+"ESPN.br": [
+"brazil",
+"ESPN.br"
+],
+"ESPN3.br": [
+"brazil",
+"ESPN3.br"
+],
+"ESPN4.br": [
+"brazil",
+"ESPN4.br"
+],
+"ESPN4LatinAmerica.us": [
+"unitedstates11",
+"ESPN 4 Centroamérica HD.us"
+],
+"ESPNPremium.ar": [
+"argentina",
+"EspnPremium.ar"
+],
+"ESPNU.us": [
+"unitedstates1",
+"ESPNU.us"
+],
+"ETB1.es": [
+"spain",
+"ETB1.es"
+],
+"ETB1On.es": [
+"spain",
+"ETB1ON.es"
+],
+"ETB2.es": [
+"spain",
+"ETB2.es"
+],
+"ETB2On.es": [
+"spain",
+"ETB2ON.es"
+],
+"ETV.mn": [
+"mongolia1",
+"ETV HD.mn"
+],
+"ETV2.ee": [
+"estonia1",
+"ETV 2.ee"
+],
+"ETVJosh.in": [
+"india",
+"ETVJosh.in"
+],
+"ETVMusic.in": [
+"india",
+"ETVMusic.in"
+],
+"ETVNews.in": [
+"india",
+"ETVNews.in"
+],
+"ETVTelugu.in": [
+"india",
+"ETVTelugu.in"
+],
+"EUMusic.ua": [
+"ukraine",
+"EUMusic.ua"
+],
+"EWTN.dr": [
+"unitedstates1",
+"EWTN.us"
+],
+"EWTNBonumTV.hu": [
+"hungary1",
+"EWTN / Bonum TV (HD).hu"
+],
+"EWTNPoland.pl": [
+"poland",
+"EWTN.pl"
+],
+"El33.es": [
+"spain",
+"33.es"
+],
+"ElevenSports1.pl": [
+"poland",
+"ElevenSports1.pl"
+],
+"ElevenSports2.pl": [
+"poland",
+"ElevenSports2.pl"
+],
+"ElevenSports3.pl": [
+"poland",
+"ElevenSports3.pl"
+],
+"ElevenSports4.pl": [
+"poland",
+"ElevenSports4.pl"
+],
+"Encuentro.ar": [
+"argentina",
+"Encuentro.ar"
+],
+"EnterFilm.ua": [
+"ukraine",
+"EnterFilm.ua"
+],
+"Enterr10Bangla.in": [
+"india",
+"Enterr10Bangla.in"
+],
+"EpicKids.in": [
+"india",
+"EpicKids.in"
+],
+"EpicMusic.in": [
+"india",
+"EpicMusic.in"
+],
+"EpicTV.in": [
+"india",
+"EPIC.in"
+],
+"EpilogesTV.gr": [
+"greece",
+"EPILOGES.gr"
+],
+"Equalympic.ua": [
+"ukraine",
+"Equalympic.ua"
+],
+"Equidia.fr": [
+"france",
+"Equidia.fr"
+],
+"Ertsulovneba.ge": [
+"georgia2",
+"Ertsulovneba.ge"
+],
+"EskaRockTV.pl": [
+"poland",
+"Eskarock.pl"
+],
+"Esport3.es": [
+"spain",
+"Esport3.es"
+],
+"EspresoTV.ua": [
+"ukraine",
+"Espreso.ua"
+],
+"EuroD.tr": [
+"turkey2",
+"Euro D.tr"
+],
+"Euronews.pl": [
+"poland",
+"Euronews.pl"
+],
+"EuronewsRomania.ro": [
+"romania",
+"Euronews.ro"
+],
+"EuropaPlusTV.ru": [
+"russia",
+"EuropaPlus.ru"
+],
+"Eurosport.in": [
+"india",
+"Eurosport.in"
+],
+"Eurosport1.fr": [
+"france",
+"Eurosport1.fr"
+],
+"Eurosport2.fr": [
+"france",
+"Eurosport2.fr"
+],
+"Eveo.fi": [
+"finland",
+"Eveo.fi"
+],
+"ExaTV.mx": [
+"mexico2",
+"EXA TV.mx"
+],
+"ExpoChannel.au": [
+"australia",
+"Expo.au"
+],
+"FAN.ru": [
+"russia",
+"FAN.ru"
+],
+"FBIFiles.us": [
+"unitedstates9",
+"FBI Files.us"
+],
+"FBTV.tr": [
+"turkey1",
+"FB TV.tr"
+],
+"FEM3.hu": [
+"hungary1",
+"FEM3.hu"
+],
+"FONMusic.ru": [
+"russia",
+"FonMusic.ru"
+],
+"FRANCE24(FR).es": [
+"france",
+"France24.fr"
+],
+"FREEDOM.ua": [
+"ukraine",
+"Freedom.ua"
+],
+"FTV.uz": [
+"uzbekistan1",
+"FTV HD.uz"
+],
+"FailArmy.us": [
+"unitedstates9",
+"FailArmy.us"
+],
+"FaithTV.za": [
+"southafrica1",
+"FAITH.za"
+],
+"FaithUK.uk": [
+"unitedkingdom",
+"FaithUK.uk"
+],
+"FaktMarathi.in": [
+"india",
+"FaktMarathi.in"
+],
+"Fame95FM.jm": [
+"jamaica",
+"FAME95FM.jm"
+],
+"FamilyTies.us": [
+"unitedstates9",
+"Family Ties.us"
+],
+"FashionTV.br": [
+"brazil",
+"FashionTV.br"
+],
+"Fast1.in": [
+"india",
+"Fast1.in"
+],
+"Fauna.ua": [
+"ukraine",
+"Fauna.ua"
+],
+"FavoritTV.ro": [
+"romania",
+"Favorit.ro"
+],
+"Film4.hu": [
+"hungary1",
+"Film 4 (HD).hu"
+],
+"FilmCafe.hu": [
+"hungary1",
+"Film Café (HD).hu"
+],
+"FilmPlus.hu": [
+"hungary1",
+"film+ (HD).hu"
+],
+"FilmUADrama.ua": [
+"ukraine",
+"FILMUADRAMA.ua"
+],
+"Firstlight.nz": [
+"newzealand",
+"Firstlight.nz"
+],
+"FolxSlovenija.si": [
+"slovenia",
+"FolxSlovenija.si"
+],
+"FoodNetwork.hu": [
+"hungary1",
+"Food Network (HD).hu"
+],
+"FoodTime.ru": [
+"russia",
+"FoodTime.ru"
+],
+"ForensicFiles.us": [
+"unitedstates9",
+"Forensic Files.us"
+],
+"Formula.ge": [
+"georgia2",
+"FORMULA.ge"
+],
+"Fox.pl": [
+"poland",
+"FOX.pl"
+],
+"Fox.us": [
+"unitedstates5",
+"FOX.us"
+],
+"FoxBusinessNetwork.us": [
+"unitedstates10",
+"Fox Business Network.us"
+],
+"FoxSports.ar": [
+"argentina",
+"FoxSports.ar"
+],
+"France3.fr": [
+"france",
+"France3.fr"
+],
+"France4.fr": [
+"france",
+"France4.fr"
+],
+"France5.fr": [
+"france",
+"France5.fr"
+],
+"Franceinfo.fr": [
+"france",
+"FranceInfo.fr"
+],
+"Frasier.us": [
+"unitedstates9",
+"Frasier.us"
+],
+"FreeSpeechTV.us": [
+"unitedstates10",
+"Free Speech TV.us"
+],
+"Frikanalen.no": [
+"norway",
+"Frikanalen.no"
+],
+"FunBox.cl": [
+"chile1",
+"Funbox.cl"
+],
+"GBNews.uk": [
+"unitedkingdom",
+"GBNews.uk"
+],
+"GMM25.th": [
+"thailand2",
+"GMM 25.th"
+],
+"GREATmovies.uk": [
+"unitedkingdom",
+"GreatMovies.uk"
+],
+"GTCNews.in": [
+"india",
+"GTCNews.in"
+],
+"GTCPunjabi.in": [
+"india",
+"GTCPunjabi.in"
+],
+"Galavision.us": [
+"unitedstates10",
+"Galavision (East).us"
+],
+"Galaxy4.hu": [
+"hungary1",
+"Galaxy 4 (HD).hu"
+],
+"GamePlus.ca": [
+"canada",
+"GAME+HD.ca"
+],
+"GameShowCentral.us": [
+"unitedstates9",
+"Game Show Central.us"
+],
+"GameShowNetwork.us": [
+"unitedstates5",
+"Game Show Network.us"
+],
+"GarfieldandFriends.us": [
+"unitedstates9",
+"Garfield and Friends.us"
+],
+"GhostHunters.us": [
+"unitedstates9",
+"Ghost Hunters.us"
+],
+"GiaLaiTV.vn": [
+"vietnam1",
+"Gia Lai TV.vn"
+],
+"GlazamiTurista.ru": [
+"russia",
+"GlazamiTurista.ru"
+],
+"GlobalPunjab.in": [
+"india",
+"GlobalPunjab.in"
+],
+"GloboplayNovelas.br": [
+"brazil",
+"GloboplayNovelas.br"
+],
+"Globovision.ve": [
+"venezuela1",
+"GLOBOVISION.ve"
+],
+"Go3Sport1.ee": [
+"estonia1",
+"Go3 Sport 1.ee"
+],
+"Goldmines.in": [
+"india",
+"Goldmines.in"
+],
+"GoldminesMovies.in": [
+"india",
+"GoldminesMovies.in"
+],
+"GoodNewsToday.in": [
+"india",
+"GoodNewsToday.in"
+],
+"GoodnessTV.in": [
+"india",
+"Goodness.in"
+],
+"GordonRamsaysHellsKitchen.us": [
+"unitedstates9",
+"Gordon Ramsay's Hell's Kitchen.us"
+],
+"GreatEntertainmentTelevision.us": [
+"unitedstates10",
+"Great Entertainment Television (great.).us"
+],
+"Groznyj.ru": [
+"russia",
+"Groznyj.ru"
+],
+"GuaranteeNews.in": [
+"india",
+"GuaranteeNews.in"
+],
+"Guatevision.gt": [
+"guatemala",
+"Guatevision.gt"
+],
+"GuberniaSamara.ru": [
+"russia",
+"GuberniaSamara.ru"
+],
+"GulistanNews.in": [
+"india",
+"GulistanNews.in"
+],
+"Gulli.fr": [
+"france",
+"Gulli.fr"
+],
+"Gyandarshan.in": [
+"india",
+"Gyandarshan.in"
+],
+"HAHATV.sk": [
+"slovakia2",
+"HaHa TV.sk"
+],
+"HBO2.pl": [
+"poland",
+"HBO2.pl"
+],
+"HBO2LatinAmerica.us": [
+"unitedstates7",
+"HBO2.us"
+],
+"HBOLatinAmerica.us": [
+"unitedstates1",
+"HBO.us"
+],
+"HBOPlusLatinAmerica.us": [
+"unitedstates1",
+"HBO.us"
+],
+"HGTV.hu": [
+"hungary1",
+"HGTV (HD).hu"
+],
+"HGTV.nz": [
+"newzealand",
+"HGTV.nz"
+],
+"HGTVLatinAmerica.us": [
+"unitedstates1",
+"HGTV.us"
+],
+"HMTV.in": [
+"india",
+"HMTV.in"
+],
+"HOLAPlay.es": [
+"spain",
+"HolaPlay.es"
+],
+"HOTZone.il": [
+"israel",
+"hotzone.il"
+],
+"HRT1.hr": [
+"croatia",
+"HRT1.hr"
+],
+"HRT2.hr": [
+"croatia",
+"HRT2.hr"
+],
+"HRT3.hr": [
+"croatia",
+"HRT3.hr"
+],
+"HSE.de": [
+"germany",
+"HSE.de"
+],
+"HSN.us": [
+"unitedstates1",
+"HSN.us"
+],
+"HTV.us": [
+"unitedstates10",
+"Hunan Satellite TV (HTV) (Chinese Mandarin).us"
+],
+"HTV1.vn": [
+"vietnam1",
+"HTV1 HD.vn"
+],
+"HTV2.vn": [
+"vietnam1",
+"HTV2 HD.vn"
+],
+"HTV3.vn": [
+"vietnam1",
+"HTV3 HD.vn"
+],
+"HTV7.vn": [
+"vietnam1",
+"HTV7 HD.vn"
+],
+"HTV9.vn": [
+"vietnam1",
+"HTV9 HD.vn"
+],
+"HappyDays.us": [
+"unitedstates9",
+"Happy Days.us"
+],
+"HareKrsnaTV.in": [
+"india",
+"HareKrsna.in"
+],
+"HeadlinesTripura.in": [
+"india",
+"HeadlinesTripura.in"
+],
+"Hero.fi": [
+"finland",
+"Hero.fi"
+],
+"HindiKhabar.in": [
+"india",
+"HindiKhabar.in"
+],
+"Historia.es": [
+"spain",
+"Historia.es"
+],
+"History.br": [
+"brazil",
+"History.br"
+],
+"History.hu": [
+"hungary1",
+"History (HD).hu"
+],
+"History.pl": [
+"poland",
+"HISTORY.pl"
+],
+"HistoryHit.uk": [
+"unitedkingdom",
+"HistoryHit.uk"
+],
+"HistoryLatinAmerica.us": [
+"dominican1",
+"Canal History (República Dominicana).do"
+],
+"Hit.ru": [
+"russia",
+"Hit.ru"
+],
+"HobbyMaker.uk": [
+"unitedkingdom",
+"HobbyMaker.uk"
+],
+"HogansHeroes.us": [
+"unitedstates9",
+"Hogan's Heroes.us"
+],
+"HolaTVLatinAmerica.us": [
+"unitedstates10",
+"¡Hola! TV (USA).us"
+],
+"Home4K.ru": [
+"russia",
+"Home4K.ru"
+],
+"IBC24.in": [
+"india",
+"IBC24.in"
+],
+"ICTV.ua": [
+"ukraine",
+"ICTV.ua"
+],
+"ICTV2.ua": [
+"ukraine",
+"ICTV2.ua"
+],
+"ID.bg": [
+"bulgaria4",
+"ID (Investigation Discovery).bg"
+],
+"IDJTV.rs": [
+"serbia4",
+"IDJTV HD.rs"
+],
+"ILoveLucy.us": [
+"unitedstates9",
+"I Love Lucy.us"
+],
+"INH24x7.in": [
+"india",
+"INH24X7.in"
+],
+"INews.in": [
+"india",
+"INews.in"
+],
+"IONPlus.us": [
+"unitedstates7",
+"Ion Plus.us"
+],
+"IciRDI.ca": [
+"canada",
+"ICIRDI.ca"
+],
+"ImagenTV.mx": [
+"mexico2",
+"IMAGEN TELEVISION.mx"
+],
+"ImediTV.ge": [
+"georgia2",
+"Imedi.ge"
+],
+"InRatingTV.ua": [
+"ukraine",
+"InRating.ua"
+],
+"Ind24.in": [
+"india",
+"IND24.in"
+],
+"InkMaster.us": [
+"unitedstates9",
+"Ink Master.us"
+],
+"InooroTV.ke": [
+"kenya1",
+"Inooro TV.ke"
+],
+"Insync.in": [
+"india",
+"Insync.in"
+],
+"Inter.ua": [
+"ukraine",
+"Inter.ua"
+],
+"InterPlus.ua": [
+"ukraine",
+"Inter.ua"
+],
+"InvestigationDiscoveryLatinAmerica.us": [
+"unitedstates10",
+"Investigation Discovery.us"
+],
+"Istoki.ru": [
+"russia",
+"Istoki.ru"
+],
+"IzauraTV.hu": [
+"hungary1",
+"Izaura TV (HD).hu"
+],
+"JAG.us": [
+"unitedstates9",
+"JAG.us"
+],
+"JBS.us": [
+"unitedstates2",
+"JBS.us"
+],
+"JTV.id": [
+"indonesia",
+"JTV.id"
+],
+"JaiMaharashtra.in": [
+"india",
+"JaiMaharashtra.in"
+],
+"JaihindTV.in": [
+"india",
+"JAIHIND.in"
+],
+"JewishLifeTelevision.us": [
+"unitedstates11",
+"Jewish Life Television HD.us"
+],
+"Jim.fi": [
+"finland",
+"Jim.fi"
+],
+"JimJam.hu": [
+"hungary1",
+"JimJam.hu"
+],
+"JockyTV.hu": [
+"hungary1",
+"Jocky TV.hu"
+],
+"Jonack.in": [
+"india",
+"Jonack.in"
+],
+"JustforLaughsGags.us": [
+"unitedstates9",
+"Just for Laughs GAGS.us"
+],
+"JusticiaTV.mx": [
+"mexico2",
+"JUSTICIA TV.mx"
+],
+"Juwelo.de": [
+"germany",
+"Juwelo.de"
+],
+"K1.ua": [
+"ukraine",
+"K1.ua"
+],
+"K2.ua": [
+"ukraine",
+"K2.ua"
+],
+"K24.ke": [
+"kenya1",
+"K24.ke"
+],
+"KBCNews.in": [
+"india",
+"KBCNews.in"
+],
+"KHL.ru": [
+"russia",
+"KHL.ru"
+],
+"KHLPrime.ru": [
+"russia",
+"KHLPrime.ru"
+],
+"KIX.hk": [
+"hongkong2",
+"KIX.hk"
+],
+"KairaliNews.in": [
+"india",
+"KairaliNews.in"
+],
+"KanakNews.in": [
+"india",
+"KanakNews.in"
+],
+"Kanal23.tr": [
+"turkey2",
+"KANAL 23.tr"
+],
+"Kanal3.tr": [
+"turkey2",
+"Kanal 3.tr"
+],
+"Kanal33.tr": [
+"turkey3",
+"KANAL 33.tr"
+],
+"KaposTV.hu": [
+"hungary1",
+"Kapos TV.hu"
+],
+"KashishNews.in": [
+"india",
+"KashishNews.in"
+],
+"KempenTV.nl": [
+"netherlands",
+"KempenTV.nl"
+],
+"KiKA.de": [
+"germany",
+"KiKA.de"
+],
+"Kino1.ru": [
+"russia",
+"Kino1.ru"
+],
+"Kino1.ua": [
+"ukraine",
+"Kino1.ua"
+],
+"KinoHit.ru": [
+"russia",
+"Kinohit.ru"
+],
+"Kinokomedija.ru": [
+"russia",
+"Kinokomedija.ru"
+],
+"Kinopokaz.ru": [
+"russia",
+"Kinopokaz.ru"
+],
+"Kinosemja.ru": [
+"russia",
+"Kinosemja.ru"
+],
+"Kinosvidanie.ru": [
+"russia",
+"Kinosvidanie.ru"
+],
+"Kinoteatr.uz": [
+"uzbekistan1",
+"Kinoteatr.uz"
+],
+"Kinouzhas.ru": [
+"russia",
+"Kinouzhas.ru"
+],
+"Klara.be": [
+"belgium",
+"Klara.be"
+],
+"KnessetChannel.il": [
+"israel",
+"knesset.il"
+],
+"KnowledgeNetwork.ca": [
+"canada",
+"KnowledgeNetwork.ca"
+],
+"KontraChannel.gr": [
+"greece",
+"Kontra.gr"
+],
+"Kuban24.ru": [
+"russia",
+"Kuban24.ru"
+],
+"Kyiv.ua": [
+"ukraine",
+"Kyiv.ua"
+],
+"L1TV.nl": [
+"netherlands",
+"L1TV.nl"
+],
+"LCI.fr": [
+"france",
+"LCI.fr"
+],
+"LCP.fr": [
+"france",
+"LCP.fr"
+],
+"LNK.lt": [
+"lithuania",
+"LNK.lt"
+],
+"LRTOpus.lt": [
+"lithuania",
+"LRTOpus.lt"
+],
+"LRTPlius.lt": [
+"lithuania",
+"LRTPlius.lt"
+],
+"LRTRadijas.lt": [
+"lithuania",
+"LRTRadijas.lt"
+],
+"LRTTV.lt": [
+"lithuania",
+"LRT.lt"
+],
+"LTV1.lv": [
+"latvia1",
+"LTV1.lv"
+],
+"LTV7.lv": [
+"latvia1",
+"LTV7.lv"
+],
+"La1.es": [
+"spain",
+"LA1.es"
+],
+"La1Catalunya.es": [
+"spain",
+"La1Catalunya.es"
+],
+"La2.es": [
+"spain",
+"La2.es"
+],
+"La2Catalunya.es": [
+"spain",
+"La2Catalunya.es"
+],
+"La8Mediterraneo.es": [
+"spain",
+"La8Mediterraneo.es"
+],
+"LaoCaiTV.vn": [
+"vietnam1",
+"Lào Cai TV.vn"
+],
+"Latele.py": [
+"paraguay2",
+"latele.py"
+],
+"Latina.pe": [
+"peru",
+"Latina.pe"
+],
+"Lausitzwelle.de": [
+"germany",
+"LAUSITZWELLE.de"
+],
+"LawCrime.us": [
+"unitedstates10",
+"Law And Crime.us"
+],
+"LenTV24.ru": [
+"russia",
+"LenTV24.ru"
+],
+"Leomax24.ru": [
+"russia",
+"Leomax24.ru"
+],
+"LietuvosRytasTV.lt": [
+"lithuania",
+"LietuvosRytas.lt"
+],
+"LifeTV.ee": [
+"estonia1",
+"LIFE TV.ee"
+],
+"LifeTV.hu": [
+"hungary1",
+"Life TV (HD).hu"
+],
+"LineTV.tr": [
+"turkey2",
+"Line TV.tr"
+],
+"Liv.fi": [
+"finland",
+"Liv.fi"
+],
+"Loading.br": [
+"brazil",
+"Loading.br"
+],
+"LoveNature.ca": [
+"canada",
+"LoveNature.ca"
+],
+"LuysTV.tr": [
+"turkey2",
+"Luys TV.tr"
+],
+"M1.hu": [
+"hungary1",
+"M1 (HD).hu"
+],
+"M1.ua": [
+"ukraine",
+"M1.ua"
+],
+"M2.ua": [
+"ukraine",
+"M2.ua"
+],
+"M5.hu": [
+"hungary1",
+"M5 (HD).hu"
+],
+"M6.fr": [
+"france",
+"M6.fr"
+],
+"MAX4.hu": [
+"hungary1",
+"Max 4.hu"
+],
+"MBCAmerica.us": [
+"unitedstates3",
+"MBC America (Korean) (3643).us"
+],
+"MBCMasr2.eg": [
+"egypt2",
+"MBC MASR 2.eg"
+],
+"MCOTHD.th": [
+"thailand2",
+"MCOT HD.th"
+],
+"MHOneShraddha.in": [
+"india",
+"MHOneShraddha.in"
+],
+"MNB.mn": [
+"mongolia1",
+"MNB Гэр Бүл.mn"
+],
+"MNBSport.mn": [
+"mongolia1",
+"MNB Sport.mn"
+],
+"MNM.be": [
+"belgium",
+"MNM.be"
+],
+"MQTV.id": [
+"indonesia",
+"MQTV.id"
+],
+"MTA1World.uk": [
+"unitedkingdom",
+"MTA1World.uk"
+],
+"MTV.de": [
+"germany",
+"MTV.de"
+],
+"MTV.in": [
+"india",
+"MTV.in"
+],
+"MTV3.fi": [
+"finland",
+"MTV3.fi"
+],
+"MTVBiggestPop.us": [
+"unitedstates9",
+"MTV Biggest Pop.us"
+],
+"MTVDating.us": [
+"unitedstates9",
+"MTV Dating.us"
+],
+"MTVJerseyShore.us": [
+"unitedstates9",
+"MTV Jersey Shore.us"
+],
+"MTVReality.us": [
+"unitedstates9",
+"MTV Reality.us"
+],
+"MTVRidiculousness.us": [
+"unitedstates9",
+"MTV Ridiculousness.us"
+],
+"MTVSpankinNew.us": [
+"unitedstates9",
+"MTV Spankin’ New.us"
+],
+"MTVSub.fi": [
+"finland",
+"MTVSub.fi"
+],
+"MTVVolgograd.ru": [
+"russia",
+"MTVVolgograd.ru"
+],
+"MUTV.uk": [
+"unitedkingdom",
+"MUTV.uk"
+],
+"Magnat.ru": [
+"russia",
+"Magnat.ru"
+],
+"MagyarMoziTV.hu": [
+"hungary1",
+"Magyar Mozi TV (HD).hu"
+],
+"MahaaMax.in": [
+"india",
+"MahaaMax.in"
+],
+"MahaaNews.in": [
+"india",
+"MAHAANEWS.in"
+],
+"Mahalla.uz": [
+"uzbekistan1",
+"Mahalla.uz"
+],
+"Maidan.ru": [
+"russia",
+"Maidan.ru"
+],
+"Mama.ru": [
+"russia",
+"Mama.ru"
+],
+"ManoramaNews.in": [
+"india",
+"ManoramaNews.in"
+],
+"ManoranjanMovies.in": [
+"india",
+"ManoranjanMovies.in"
+],
+"ManoranjanPrime.in": [
+"india",
+"ManoranjanPrime.in"
+],
+"Mariavision.cl": [
+"mexico2",
+"MARIAVISIÓN.mx"
+],
+"MarriedwithChildren.us": [
+"unitedstates9",
+"Married... with Children.us"
+],
+"Mastiii.in": [
+"india",
+"Mastiii.in"
+],
+"Match4.hu": [
+"hungary1",
+"Match4 (HD).hu"
+],
+"MatchPremier.ru": [
+"russia",
+"MatchPremier.ru"
+],
+"MatchStrana.ru": [
+"russia",
+"MatchStrana.ru"
+],
+"Matele.be": [
+"belgium",
+"MaTele.be"
+],
+"MathrubhumiNews.in": [
+"india",
+"MathrubhumiNews.in"
+],
+"Matlock.us": [
+"unitedstates9",
+"Matlock.us"
+],
+"MaxTV.ch": [
+"switzerland3",
+"Max TV.ch"
+],
+"MediaOne.in": [
+"india",
+"MediaOne.in"
+],
+"MeltemTV.tr": [
+"turkey3",
+"MELTEM TV.tr"
+],
+"MeridianoTV.ve": [
+"venezuela1",
+"MERIDIANO TV.ve"
+],
+"MeritStreet.us": [
+"unitedstates7",
+"merit street.us"
+],
+"MetroTV.ar": [
+"argentina",
+"Metro.ar"
+],
+"MezzoLive.fr": [
+"france",
+"Mezzo.fr"
+],
+"MidsomerMurders.us": [
+"unitedstates9",
+"Midsomer Murders.us"
+],
+"MilanTV.it": [
+"italy1",
+"Milan TV.it"
+],
+"Millet.ru": [
+"russia",
+"Millet.ru"
+],
+"Milliy.uz": [
+"uzbekistan1",
+"Milliy TV.uz"
+],
+"Minimax.hu": [
+"hungary1",
+"Minimax.hu"
+],
+"Mir.ru": [
+"russia",
+"Mir.ru"
+],
+"Mir24.ru": [
+"russia",
+"Mir24.ru"
+],
+"MirSeriala.ru": [
+"russia",
+"MirSeriala.ru"
+],
+"MiracleTVPlus.ci": [
+"ivorycoast1",
+"MIRACLE TV+.ci"
+],
+"MirrorNow.in": [
+"india",
+"MirrorNow.in"
+],
+"MissionImpossible.us": [
+"unitedstates9",
+"Mission Impossible.us"
+],
+"Moldova1.md": [
+"moldova",
+"Moldova1.md"
+],
+"Moldova2.md": [
+"moldova",
+"Moldova2.md"
+],
+"MonsterJam.us": [
+"unitedstates9",
+"Monster Jam.us"
+],
+"MorePlutoTVComedy.us": [
+"unitedstates9",
+"More Pluto TV Comedy.us"
+],
+"Moskva24.ru": [
+"russia",
+"Moskva24.ru"
+],
+"Motorvision.de": [
+"germany",
+"Motorvision.de"
+],
+"MovieBox.mn": [
+"mongolia1",
+"MovieBox.mn"
+],
+"MovistarPlus.pe": [
+"peru",
+"MovistarPlus.pe"
+],
+"MoziPlus.hu": [
+"hungary1",
+"Mozi+ (HD).hu"
+],
+"Moziverzum.hu": [
+"hungary1",
+"Moziverzum (HD).hu"
+],
+"Mult.ru": [
+"russia",
+"Mult.ru"
+],
+"MusicTop.ar": [
+"argentina",
+"MusicTop.ar"
+],
+"MuzSoyuz.ru": [
+"russia",
+"MuzSoyuz.ru"
+],
+"MuzsikaTV.hu": [
+"hungary1",
+"Muzsika TV.hu"
+],
+"MuzykaPervogo.ru": [
+"russia",
+"MuzykaPervogo.ru"
+],
+"MyDestinationTV.us": [
+"unitedstates11",
+"MyDestination.TV HD.us"
+],
+"N24Doku.de": [
+"germany",
+"N24Doku.de"
+],
+"NBATV.us": [
+"unitedstates10",
+"NBA TV.us"
+],
+"NBC.us": [
+"unitedstates7",
+"NBC.us"
+],
+"NCIS.us": [
+"unitedstates9",
+"NCIS.us"
+],
+"NCISLosAngeles.us": [
+"unitedstates9",
+"NCIS: Los Angeles.us"
+],
+"NDTV24x7.in": [
+"india",
+"NDTV24x7.in"
+],
+"NDTVRajasthan.in": [
+"india",
+"NDTVRajasthan.in"
+],
+"NENews.in": [
+"india",
+"NENEWS.in"
+],
+"NFLChannel.us": [
+"unitedstates9",
+"NFL Channel.us"
+],
+"NOVO19.fr": [
+"france",
+"NOVO19.fr"
+],
+"NOWRock.uk": [
+"unitedkingdom",
+"NowRock.uk"
+],
+"NOWTV.tr": [
+"turkey1",
+"NOW.tr"
+],
+"NRWision.de": [
+"germany",
+"NRWision.de"
+],
+"NST.ru": [
+"russia",
+"NST.ru"
+],
+"NTM.ru": [
+"russia",
+"NTM.ru"
+],
+"NTN.ua": [
+"ukraine",
+"NTN.ua"
+],
+"NTN24.co": [
+"colombia1",
+"NTN24.co"
+],
+"NTV.mn": [
+"mongolia1",
+"NTV.mn"
+],
+"NTV.ru": [
+"russia",
+"ntv.ru"
+],
+"NTVTelugu.in": [
+"india",
+"NTVTelugu.in"
+],
+"NashBridges.us": [
+"unitedstates9",
+"Nash Bridges.us"
+],
+"Nashville.us": [
+"unitedstates9",
+"Nashville.us"
+],
+"NationTV.th": [
+"thailand2",
+"Nation TV.th"
+],
+"National24Plus.ro": [
+"romania",
+"National24Plus.ro"
+],
+"NationalGeographic.hu": [
+"hungary1",
+"National Geographic (HD).hu"
+],
+"NationalGeographic.us": [
+"unitedstates10",
+"National Geographic Channel.us"
+],
+"NationalGeographicLatinAmerica.us": [
+"unitedstates10",
+"National Geographic Channel.us"
+],
+"NationalGeographicWild.bg": [
+"bulgaria4",
+"National Geographic Wild.bg"
+],
+"NationalGeographicWild.hu": [
+"hungary1",
+"National Geographic Wild (HD).hu"
+],
+"Nauka.ru": [
+"russia",
+"Nauka.ru"
+],
+"Nauka.ua": [
+"ukraine",
+"Nauka.ua"
+],
+"Navo.uz": [
+"uzbekistan1",
+"Navo.uz"
+],
+"Nelonen.fi": [
+"finland",
+"Nelonen.fi"
+],
+"Nepal1.in": [
+"india",
+"Nepal1.in"
+],
+"Network10.in": [
+"india",
+"Network10.in"
+],
+"NewTV.pl": [
+"poland",
+"NewTV.pl"
+],
+"News18Bangla.in": [
+"india",
+"News18Bangla.in"
+],
+"News18BiharJharkhand.in": [
+"india",
+"News18BiharJharkhand.in"
+],
+"News18Gujarati.in": [
+"india",
+"News18Gujarati.in"
+],
+"News18India.in": [
+"india",
+"News18India.in"
+],
+"News18Kannada.in": [
+"india",
+"News18Kannada.in"
+],
+"News18Kerala.in": [
+"india",
+"News18Kerala.in"
+],
+"News18Odia.in": [
+"india",
+"News18Odia.in"
+],
+"News18Rajasthan.in": [
+"india",
+"NEWS18RAJASTHAN.in"
+],
+"News1India.in": [
+"india",
+"News1India.in"
+],
+"News24.al": [
+"albania",
+"News24.al"
+],
+"News24.au": [
+"australia",
+"News24.au"
+],
+"News24.in": [
+"india",
+"News24.in"
+],
+"News24Weather.au": [
+"australia",
+"News24Weather.au"
+],
+"News24World.au": [
+"australia",
+"News24World.au"
+],
+"News9Live.in": [
+"india",
+"News9.in"
+],
+"NewsStateUPUK.in": [
+"india",
+"NewsStateUKUP.in"
+],
+"NewsTamil24x7.in": [
+"india",
+"NewsTamil24x7.in"
+],
+"NewsX.in": [
+"india",
+"NewsX.in"
+],
+"NgheAnTV.vn": [
+"vietnam1",
+"Nghệ An (HD).vn"
+],
+"NickJr.hu": [
+"hungary1",
+"Nick Jr.hu"
+],
+"NickJrPlutoTV.us": [
+"unitedstates9",
+"Nick Jr. Pluto TV.us"
+],
+"Nickelodeon.bg": [
+"bulgaria1",
+"Nickelodeon.bg"
+],
+"Nickelodeon.de": [
+"germany",
+"Nickelodeon.de"
+],
+"Nickelodeon.hu": [
+"hungary1",
+"Nickelodeon (HD).hu"
+],
+"Nickelodeon.nl": [
+"netherlands",
+"Nickelodeon.nl"
+],
+"Nickelodeon.pl": [
+"poland",
+"Nickelodeon.pl"
+],
+"Nickelodeon.ru": [
+"russia",
+"Nickelodeon.ru"
+],
+"NickelodeonLatinAmerica.us": [
+"dominican1",
+"Canal Nickelodeon (República Dominicana).do"
+],
+"Nicktoons.hu": [
+"hungary1",
+"Nicktoons (HD).hu"
+],
+"Nicktoons.pl": [
+"poland",
+"Nicktoons.pl"
+],
+"NileDrama.eg": [
+"egypt2",
+"Nile Drama.eg"
+],
+"Nitro.de": [
+"germany",
+"NITRO.de"
+],
+"Nosey.us": [
+"unitedstates9",
+"Nosey.us"
+],
+"Notele.be": [
+"belgium",
+"NoTele.be"
+],
+"NouvelleCaledonie1ere.nc": [
+"newcaledonia1",
+"NOUVELLE CALEDONIE 1ERE.nc"
+],
+"Nova.bg": [
+"bulgaria4",
+"NOVA TV.bg"
+],
+"Nova.rs": [
+"serbia4",
+"Nova Television HD (BG).rs"
+],
+"NovaNews.bg": [
+"bulgaria2",
+"Nova News HD.bg"
+],
+"Now70s.uk": [
+"unitedkingdom",
+"Now70s.uk"
+],
+"Now80s.uk": [
+"unitedkingdom",
+"Now80s.uk"
+],
+"Now90s00s.uk": [
+"unitedkingdom",
+"Now90s00s.uk"
+],
+"NuestraTeleInternacional.co": [
+"colombia2",
+"NUESTRA TELE.co"
+],
+"NueveTV.mx": [
+"mexico2",
+"NUEVE.mx"
+],
+"NuevoTiempoTV.cl": [
+"chile1",
+"Nuevo Tiempo.cl"
+],
+"Number1TV.tr": [
+"turkey3",
+"NUMBER1 TV HD.tr"
+],
+"NurafshonTV.uz": [
+"uzbekistan1",
+"Nurafshon TV.uz"
+],
+"O.ru": [
+"russia",
+"O.ru"
+],
+"ONBiBi.vn": [
+"vietnam1",
+"ON Bibi HD.vn"
+],
+"ONCine.vn": [
+"vietnam1",
+"ON Cine HD.vn"
+],
+"ONEChannel.vn": [
+"vietnam1",
+"ON E Channel.vn"
+],
+"ONKids.vn": [
+"vietnam1",
+"ON Kids (HD).vn"
+],
+"ONLife.vn": [
+"vietnam1",
+"ON Life (HD).vn"
+],
+"ONMovies.vn": [
+"vietnam1",
+"ON MOVIES (HD).vn"
+],
+"ONMusic.vn": [
+"vietnam1",
+"ON MUSIC HD.vn"
+],
+"ONO2TV.vn": [
+"vietnam1",
+"ON O2TV HD.vn"
+],
+"ONPhimViet.vn": [
+"vietnam1",
+"ON Phim Việt HD.vn"
+],
+"ONStyleTV.vn": [
+"vietnam1",
+"ON Style TV HD.vn"
+],
+"ONVieDramas.vn": [
+"vietnam1",
+"ON Vie Dramas.vn"
+],
+"ONVieGiaiTri.vn": [
+"vietnam1",
+"ON Vie Giải trí.vn"
+],
+"ORF1.at": [
+"austria",
+"ORF1.at"
+],
+"ORF2.at": [
+"austria",
+"ORF2.at"
+],
+"OTR.ru": [
+"russia",
+"OTR.ru"
+],
+"OTSE.ua": [
+"ukraine",
+"OTSE.ua"
+],
+"OWN.us": [
+"unitedstates1",
+"OWN.us"
+],
+"OlayTurkTV.tr": [
+"turkey4",
+"OlayTürk.tr"
+],
+"OmroepZeeland.nl": [
+"netherlands",
+"OmroepZeeland.nl"
+],
+"One.mt": [
+"malta1",
+"ONE HD.mt"
+],
+"One31.th": [
+"thailand2",
+"ONE31 HD.th"
+],
+"OnePiece.us": [
+"unitedstates9",
+"One Piece.us"
+],
+"Ozbekiston.uz": [
+"uzbekistan1",
+"Ozbekiston.uz"
+],
+"Ozbekiston24.uz": [
+"uzbekistan1",
+"O'zbekiston24 HD.uz"
+],
+"OzbekistonTarixi.uz": [
+"uzbekistan1",
+"O'zbekiston Tarixi HD.uz"
+],
+"OzoneTV.hu": [
+"hungary1",
+"Ozone TV (HD).hu"
+],
+"PLUSPLUS.ua": [
+"ukraine",
+"PLUSPLUS.ua"
+],
+"PTCPunjabi.in": [
+"india",
+"PTCPunjabi.in"
+],
+"PTCSimran.in": [
+"india",
+"PTCSimran.in"
+],
+"Pakapaka.ar": [
+"argentina",
+"PakaPaka.ar"
+],
+"PalitraNews.ge": [
+"georgia1",
+"Palitra News.ge"
+],
+"Paravision.py": [
+"paraguay2",
+"Paravisión.py"
+],
+"PasandTV.in": [
+"india",
+"Pasand.in"
+],
+"PasionesLatinAmerica.us": [
+"unitedstates10",
+"Pasiones (USA).us"
+],
+"PerryMason.us": [
+"unitedstates9",
+"Perry Mason.us"
+],
+"Pershyi.ua": [
+"ukraine",
+"Pershyi.ua"
+],
+"PershyiZahidnyi.ua": [
+"ukraine",
+"PershyiZahidnyi.ua"
+],
+"Pitaara.in": [
+"india",
+"Pitaara.in"
+],
+"PixelTV.ua": [
+"ukraine",
+"Pixel.ua"
+],
+"PlutoClassicMovieWesterns.us": [
+"unitedstates9",
+"Pluto Classic Movie Westerns.us"
+],
+"PlutoTVActionMovies.us": [
+"unitedstates9",
+"Pluto TV Action Movies.us"
+],
+"PlutoTVAdventure.us": [
+"unitedstates9",
+"Pluto TV Adventure.us"
+],
+"PlutoTVAnime.us": [
+"unitedstates9",
+"Pluto TV Anime.us"
+],
+"PlutoTVCars.us": [
+"unitedstates9",
+"Pluto TV Cars.us"
+],
+"PlutoTVClassicTVVariety.us": [
+"unitedstates9",
+"Pluto TV Classic TV Variety.us"
+],
+"PlutoTVComedy.us": [
+"unitedstates9",
+"Pluto TV Comedy.us"
+],
+"PlutoTVComedyMovies.us": [
+"unitedstates9",
+"Pluto TV Comedy Movies.us"
+],
+"PlutoTVCrimeDrama.us": [
+"unitedstates9",
+"Pluto TV Crime Drama.us"
+],
+"PlutoTVDrama.us": [
+"unitedstates7",
+"Pluto TV Drama.us"
+],
+"PlutoTVDramaMovies.us": [
+"unitedstates9",
+"Pluto TV Drama Movies.us"
+],
+"PlutoTVFBI.us": [
+"unitedstates9",
+"Pluto TV FBI.us"
+],
+"PlutoTVFantastic.us": [
+"unitedstates9",
+"Pluto TV Fantastic.us"
+],
+"PlutoTVHorror.us": [
+"unitedstates9",
+"Pluto TV Horror.us"
+],
+"PlutoTVParanormal.us": [
+"unitedstates9",
+"Pluto TV Paranormal.us"
+],
+"PlutoTVReality.us": [
+"unitedstates9",
+"Pluto TV Reality.us"
+],
+"PlutoTVRetroActionMovies.us": [
+"unitedstates9",
+"Pluto TV Retro Action Movies.us"
+],
+"PlutoTVRetroCrimeAction.us": [
+"unitedstates9",
+"Pluto TV Retro Crime Action.us"
+],
+"PlutoTVRetroCrimeDrama.us": [
+"unitedstates9",
+"Pluto TV Retro Crime Drama.us"
+],
+"PlutoTVRetroKid.us": [
+"unitedstates9",
+"Pluto TV Retro Kid.us"
+],
+"PlutoTVSciFi.us": [
+"unitedstates9",
+"Pluto TV Sci fi.us"
+],
+"PlutoTVSnooker900.us": [
+"unitedstates9",
+"Pluto TV Snooker 900.us"
+],
+"PlutoTVTrueCrime.us": [
+"unitedstates9",
+"Pluto TV True Crime.us"
+],
+"PlutoTVWesterns.us": [
+"unitedstates9",
+"Pluto TV Westerns.us"
+],
+"Pobeda.ru": [
+"russia",
+"Pobeda.ru"
+],
+"Poehali.ru": [
+"russia",
+"Poehali.ru"
+],
+"Polonia1.pl": [
+"poland",
+"Polonia1.pl"
+],
+"PolsatRodzina.pl": [
+"poland",
+"PolsatRodzina.pl"
+],
+"PolsatSeriale.pl": [
+"poland",
+"PolsatSeriale.pl"
+],
+"Pop.uk": [
+"unitedkingdom",
+"Pop.uk"
+],
+"PowervisionTV.in": [
+"india",
+"Powervision.in"
+],
+"PratidinTime.in": [
+"india",
+"PratidinTime.in"
+],
+"Premialnoe.ru": [
+"russia",
+"Premialnoe.ru"
+],
+"Prima.ru": [
+"russia",
+"Prima.ru"
+],
+"PrimaKrimiSK.sk": [
+"slovakia1",
+"Prima KRIMI SK HD.sk"
+],
+"Prime.hu": [
+"hungary1",
+"Prime (HD).hu"
+],
+"ProSieben.de": [
+"germany",
+"ProSieben.de"
+],
+"Puls2.pl": [
+"poland",
+"PULS2.pl"
+],
+"PuthiyaThalaimurai.in": [
+"india",
+"PuthiyaThalaimurai.in"
+],
+"QPVN.vn": [
+"vietnam1",
+"QPVN (HD).vn"
+],
+"QVC.de": [
+"germany",
+"QVC.de"
+],
+"QVC.uk": [
+"unitedkingdom",
+"QVC.uk"
+],
+"QVCStyle.de": [
+"germany",
+"QVCSTYLE.de"
+],
+"QVCStyle.uk": [
+"unitedkingdom",
+"QVCStyle.uk"
+],
+"QuangNamTV.vn": [
+"vietnam1",
+"Quảng Nam.vn"
+],
+"QuangNgaiTV.vn": [
+"vietnam1",
+"Quảng Ngãi TV (HD).vn"
+],
+"RBATV.br": [
+"brazil",
+"RBATV.br"
+],
+"RBKTV.ru": [
+"russia",
+"RBK.ru"
+],
+"RCNNovelas.dr": [
+"colombia1",
+"RCN Novelas.co"
+],
+"RDSSocialTV.it": [
+"italy2",
+"Rds Social Tv.it"
+],
+"RENTV.ru": [
+"russia",
+"ren.ru"
+],
+"RFH.de": [
+"germany",
+"RFH.de"
+],
+"RFO.de": [
+"germany",
+"RFO.de"
+],
+"RITTV.br": [
+"brazil",
+"RIT.br"
+],
+"RMCStory.fr": [
+"france",
+"RMCSTORY.fr"
+],
+"RN7.nl": [
+"netherlands",
+"RN7TV.nl"
+],
+"RTGTV.ru": [
+"russia",
+"RTG.ru"
+],
+"RTL.de": [
+"germany",
+"RTL.de"
+],
+"RTLGold.hu": [
+"hungary1",
+"RTL Gold.hu"
+],
+"RTLHarom.hu": [
+"hungary1",
+"RTL HÁROM (HD).hu"
+],
+"RTLKetto.hu": [
+"hungary1",
+"RTL KETTŐ (HD).hu"
+],
+"RTLOtthon.hu": [
+"hungary1",
+"RTL Otthon.hu"
+],
+"RTLZwei.de": [
+"germany",
+"RTLZWEI.de"
+],
+"RTN.us": [
+"unitedstates1",
+"RTN.us"
+],
+"RTV1.nl": [
+"netherlands",
+"RTV1.nl"
+],
+"RTVC.ci": [
+"ivorycoast1",
+"RTVC.ci"
+],
+"RTVNoviPazar.rs": [
+"serbia1",
+"RTV Novi Pazar.rs"
+],
+"RTVUtrecht.nl": [
+"netherlands",
+"RTVUtrecht.nl"
+],
+"RTVi.ru": [
+"russia",
+"RTVi.ru"
+],
+"RUV.is": [
+"iceland",
+"RUV.is"
+],
+"RUV2.is": [
+"iceland",
+"RUV2.is"
+],
+"RadaTV.ua": [
+"ukraine",
+"Rada.ua"
+],
+"Radio1.be": [
+"belgium",
+"Radio1.be"
+],
+"RadioHitFMTV.rs": [
+"serbia1",
+"Hit FM radio.rs"
+],
+"RadioItaliaTrendTV.it": [
+"italy1",
+"Radio Italia Trend Tv HD.it"
+],
+"RaiGulp.it": [
+"italy1",
+"Rai Gulp.it"
+],
+"RaiMovie.it": [
+"italy1",
+"Rai Movie.it"
+],
+"RaiNews24.it": [
+"italy1",
+"Rai News 24.it"
+],
+"RaiScuola.it": [
+"italy2",
+"Rai Scuola.it"
+],
+"RaiStoria.it": [
+"italy1",
+"Rai Storia.it"
+],
+"Rang.in": [
+"india",
+"Rang.in"
+],
+"RaveTV.ng": [
+"nigeria1",
+"RAVE.ng"
+],
+"Rawhide.us": [
+"unitedstates4",
+"Rawhide.us"
+],
+"ReTV.lv": [
+"latvia2",
+"Re: TV.lv"
+],
+"RealAmericasVoice.us": [
+"unitedstates7",
+"Real America's Voice.us"
+],
+"RealWild.uk": [
+"unitedkingdom",
+"RealWild.uk"
+],
+"RealityChannel.il": [
+"israel",
+"reality.il"
+],
+"RedUno.bo": [
+"bolivia",
+"RedUno.bo"
+],
+"RedeSeculo21.br": [
+"brazil",
+"RedeSeculo21.br"
+],
+"RedeVida.br": [
+"brazil",
+"RedeVida.br"
+],
+"RefletTV.ci": [
+"ivorycoast1",
+"REFLET TV.ci"
+],
+"Regio90TV.nl": [
+"netherlands",
+"Regio90TV.nl"
+],
+"RegioTV.sk": [
+"slovakia2",
+"Régió TV.sk"
+],
+"RenessansTV.uz": [
+"uzbekistan1",
+"Renessans TV.uz"
+],
+"Retro.ru": [
+"russia",
+"Retro.ru"
+],
+"RiC.de": [
+"germany",
+"RiC.de"
+],
+"RotanaCinemaEgypt.eg": [
+"egypt2",
+"Rotana Cinema.eg"
+],
+"RumbaTV.co": [
+"colombia1",
+"Rumba TV.co"
+],
+"Rustavi2.ge": [
+"georgia2",
+"Rustavi 2.ge"
+],
+"Rybalka.ua": [
+"ukraine",
+"Rybalka.ua"
+],
+"Rybolov.ru": [
+"russia",
+"Rybolov.ru"
+],
+"S4C.uk": [
+"unitedkingdom",
+"S4C.uk"
+],
+"SABCNews.za": [
+"southafrica1",
+"SABC News.za"
+],
+"SAT1Gold.de": [
+"germany",
+"SAT1GOLD.de"
+],
+"SBN.mn": [
+"mongolia1",
+"SBN.mn"
+],
+"SBNTV.us": [
+"unitedstates1",
+"SBN.us"
+],
+"SCTV11.vn": [
+"vietnam1",
+"SCTV11.vn"
+],
+"SCTV12.vn": [
+"vietnam1",
+"SCTV12.vn"
+],
+"SCTV13.vn": [
+"vietnam1",
+"SCTV13.vn"
+],
+"SCTV14.vn": [
+"vietnam1",
+"SCTV14.vn"
+],
+"SCTV16.vn": [
+"vietnam1",
+"SCTV16.vn"
+],
+"SCTV18.vn": [
+"vietnam1",
+"SCTV18.vn"
+],
+"SCTV19.vn": [
+"vietnam1",
+"SCTV19.vn"
+],
+"SCTV2.vn": [
+"vietnam1",
+"SCTV2.vn"
+],
+"SCTV20.vn": [
+"vietnam1",
+"SCTV20.vn"
+],
+"SCTV3.vn": [
+"vietnam1",
+"SCTV3.vn"
+],
+"SCTV4.vn": [
+"vietnam1",
+"SCTV4.vn"
+],
+"SCTV6.vn": [
+"vietnam1",
+"SCTV6.vn"
+],
+"SCTV7.vn": [
+"vietnam1",
+"SCTV7.vn"
+],
+"SCTV9.vn": [
+"vietnam1",
+"SCTV9.vn"
+],
+"SICTV.br": [
+"brazil",
+"SIC.br"
+],
+"SOSKanalPlus.rs": [
+"serbia1",
+"SOS Kanal Plus.rs"
+],
+"STB.ua": [
+"ukraine",
+"STB.ua"
+],
+"STS.ru": [
+"russia",
+"STS.ru"
+],
+"SURTV.cl": [
+"chile1",
+"Canal del Sur.cl"
+],
+"SURTVItapua.py": [
+"paraguay1",
+"Canal Sur TV Itapúa (Paraguay).py"
+],
+"SVBC.in": [
+"india",
+"SVBC.in"
+],
+"SVBC2.in": [
+"india",
+"SVBC2.in"
+],
+"SVBC3.in": [
+"india",
+"SVBC3.in"
+],
+"SangatTV.uk": [
+"unitedkingdom",
+"Sangat.uk"
+],
+"SanskarTV.in": [
+"india",
+"Sanskar.in"
+],
+"Sarafan.ru": [
+"russia",
+"Sarafan.ru"
+],
+"SatsangTV.in": [
+"india",
+"Satsang.in"
+],
+"ServusTV.at": [
+"austria",
+"ServusTV.at"
+],
+"Sever.ru": [
+"russia",
+"Sever.ru"
+],
+"SevimliTV.uz": [
+"uzbekistan1",
+"Sevimli TV.uz"
+],
+"ShekinahTV.in": [
+"india",
+"SHEKINAH.in"
+],
+"ShemarooUmang.in": [
+"india",
+"ShemarooUmang.in"
+],
+"ShopLC.us": [
+"unitedstates4",
+"Shop LC.us"
+],
+"ShowVenTV.ve": [
+"venezuela1",
+"SHOWVEN TV.ve"
+],
+"ShowtimeFamilyZone.us": [
+"unitedstates5",
+"SHOWTIME FAMILY ZONE.us"
+],
+"Simferopol24.ru": [
+"russia",
+"Simferopol24.ru"
+],
+"SirippoliTV.in": [
+"india",
+"Sirippoli.in"
+],
+"SkaiTV.gr": [
+"greece",
+"SKAI.gr"
+],
+"SlagerTV.hu": [
+"hungary1",
+"Sláger TV (HD).hu"
+],
+"Smotrim100Detskoe.ru": [
+"russia",
+"Smotrim100Detskoe.ru"
+],
+"Smotrim100Fakty.ru": [
+"russia",
+"Smotrim100Fakty.ru"
+],
+"Smotrim100Klassika.ru": [
+"russia",
+"Smotrim100Klassika.ru"
+],
+"Smotrim100Muzhskoe.ru": [
+"russia",
+"Smotrim100Muzhskoe.ru"
+],
+"Smotrim100Prazdnik.ru": [
+"russia",
+"Smotrim100Prazdnik.ru"
+],
+"Sochi24.ru": [
+"russia",
+"Sochi24.ru"
+],
+"SolTV.pe": [
+"peru",
+"SolTV.pe"
+],
+"Solnce.ru": [
+"russia",
+"Solnce.ru"
+],
+"SonLaTV.vn": [
+"vietnam1",
+"Sơn La TV.vn"
+],
+"SongdewTV.in": [
+"india",
+"Songdew.in"
+],
+"SonyMovies.us": [
+"unitedstates11",
+"Sony Movies HD.us"
+],
+"SonyMoviesLatinAmerica.us": [
+"unitedstates11",
+"Sony Movies HD.us"
+],
+"SonyWah.in": [
+"india",
+"SonyWah.in"
+],
+"SorozatPlus.hu": [
+"hungary1",
+"Sorozat+.hu"
+],
+"SouthPark.us": [
+"unitedstates9",
+"South Park.us"
+],
+"SouthParkCartmanCollection.us": [
+"unitedstates9",
+"South Park: Cartman Collection.us"
+],
+"SouthParkEnFrancais.us": [
+"unitedstates9",
+"South Park En Français.us"
+],
+"SouthParkKennyCollection.us": [
+"unitedstates9",
+"South Park: Kenny Collection.us"
+],
+"SouthParkKyleCollection.us": [
+"unitedstates9",
+"South Park: Kyle Collection.us"
+],
+"SouthParkStanCollection.us": [
+"unitedstates9",
+"South Park: Stan Collection.us"
+],
+"SouthParkWelcometoCanada.us": [
+"unitedstates9",
+"South Park: Welcome to Canada!.us"
+],
+"SowetoTV.za": [
+"southafrica1",
+"Soweto TV.za"
+],
+"Soyuz.ru": [
+"russia",
+"Soyuz.ru"
+],
+"Space.ar": [
+"argentina",
+"Space.ar"
+],
+"Spas.ru": [
+"russia",
+"Spas.ru"
+],
+"Spektrum.hu": [
+"hungary1",
+"Spektrum (HD).hu"
+],
+"SperantaTV.ro": [
+"romania",
+"SperantaTV.ro"
+],
+"Spiler1.hu": [
+"hungary1",
+"Spíler1 TV (HD).hu"
+],
+"Spiler2.hu": [
+"hungary1",
+"Spíler2 TV (HD).hu"
+],
+"Spondon.in": [
+"india",
+"SPONDON.in"
+],
+"SpongeBobSquarePants.us": [
+"unitedstates9",
+"SpongeBob SquarePants.us"
+],
+"Sport1.hu": [
+"hungary1",
+"Sport 1 (HD).hu"
+],
+"Sport1.ua": [
+"ukraine",
+"Sport1.ua"
+],
+"Sport1Baltic.ua": [
+"ukraine",
+"Sport1Baltic.ua"
+],
+"Sport2.hu": [
+"hungary1",
+"Sport 2 (HD).hu"
+],
+"Sport2.ua": [
+"ukraine",
+"Sport2.ua"
+],
+"Sportitalia.it": [
+"italy3",
+"Sportitalia.it"
+],
+"SportsGrid.us": [
+"unitedstates11",
+"SportsGrid HD.us"
+],
+"Stadium.us": [
+"unitedstates11",
+"Stadium HD.us"
+],
+"StarChannel.gr": [
+"greece",
+"STAR.gr"
+],
+"StarChannelLatinAmerica.us": [
+"dominican1",
+"Canal Star Channel (República Dominicana).do"
+],
+"StarTV.mn": [
+"mongolia1",
+"Star TV.mn"
+],
+"StarVijay.in": [
+"india",
+"STARVijay.in"
+],
+"StartTV.gr": [
+"greece",
+"START.gr"
+],
+"StopklatkaTV.pl": [
+"poland",
+"STOPKLATKA.pl"
+],
+"Story4.hu": [
+"hungary1",
+"Story 4 (HD).hu"
+],
+"StuBru.be": [
+"belgium",
+"StuBru.be"
+],
+"StudioUniversal.dr": [
+"dominican1",
+"Canal Studio Universal (República Dominicana).do"
+],
+"Subbota.ru": [
+"russia",
+"Subbota.ru"
+],
+"SunChannel.ve": [
+"venezuela1",
+"SUN CHANNEL.ve"
+],
+"SunnaTV.ng": [
+"nigeria1",
+"Sunna TV.ng"
+],
+"SuperGeroi.ru": [
+"russia",
+"SuperGeroi.ru"
+],
+"SuperTV2.hu": [
+"hungary1",
+"Super TV2 (HD).hu"
+],
+"Surgut24.ru": [
+"russia",
+"Surgut24.ru"
+],
+"Survivor.us": [
+"unitedstates9",
+"Survivor.us"
+],
+"Svoboda.ru": [
+"russia",
+"Svoboda.ru"
+],
+"T13EnVivo.cl": [
+"chile2",
+"T13 En Vivo.cl"
+],
+"T18.fr": [
+"france",
+"T18.fr"
+],
+"T24.ru": [
+"russia",
+"T24.ru"
+],
+"TBN.us": [
+"unitedstates8",
+"TBN.us"
+],
+"TBNUK.uk": [
+"unitedkingdom",
+"TBNUK.uk"
+],
+"TCMLatinAmerica.us": [
+"unitedstates1",
+"TCM.us"
+],
+"TDIRadioTV.rs": [
+"serbia1",
+"TDI radio.rs"
+],
+"TELE5.de": [
+"germany",
+"TELE5.de"
+],
+"TET.ua": [
+"ukraine",
+"TET.ua"
+],
+"TF1.fr": [
+"france",
+"TF1.fr"
+],
+"TFX.fr": [
+"france",
+"TFX.fr"
+],
+"TG4.ie": [
+"ireland",
+"TG4.ie"
+],
+"TGRTBelgesel.tr": [
+"turkey2",
+"TGRT Belgesel.tr"
+],
+"TJC.uk": [
+"unitedkingdom",
+"TJC.uk"
+],
+"TLC.de": [
+"germany",
+"TLC.de"
+],
+"TLC.hu": [
+"hungary1",
+"TLC (HD).hu"
+],
+"TLC.in": [
+"india",
+"TLC.in"
+],
+"TLCLatinAmerica.us": [
+"unitedstates1",
+"TLC.us"
+],
+"TMC.fr": [
+"france",
+"TMC.fr"
+],
+"TMTV.mn": [
+"mongolia1",
+"TM.mn"
+],
+"TNN16.th": [
+"thailand2",
+"TNN16.th"
+],
+"TNT.ru": [
+"russia",
+"tnt.ru"
+],
+"TNT4.ru": [
+"russia",
+"tnt4.ru"
+],
+"TNTLatinAmerica.us": [
+"unitedstates1",
+"TNT.us"
+],
+"TNTSports.cl": [
+"chile2",
+"TNT Sports.cl"
+],
+"TRECE.es": [
+"colombia2",
+"Canal Trece.co"
+],
+"TRT.gr": [
+"greece",
+"TRT.gr"
+],
+"TRT3.tr": [
+"turkey3",
+"TRT 3.tr"
+],
+"TRTSporYildiz.tr": [
+"turkey1",
+"TRT SPOR YILDIZ.tr"
+],
+"TSC.ca": [
+"canada",
+"TSC.ca"
+],
+"TSports7.th": [
+"thailand2",
+"T Sports 7.th"
+],
+"TTN24.in": [
+"india",
+"TTN24.in"
+],
+"TUDN.mx": [
+"mexico2",
+"TUDN.mx"
+],
+"TV1.lt": [
+"lithuania",
+"TV1.lt"
+],
+"TV1.tr": [
+"turkey4",
+"TV1.tr"
+],
+"TV100.gr": [
+"greece",
+"TV100.gr"
+],
+"TV100.in": [
+"india",
+"TV100.in"
+],
+"TV2.hu": [
+"hungary1",
+"TV2 (HD).hu"
+],
+"TV21.ru": [
+"russia",
+"TV21.ru"
+],
+"TV264.tr": [
+"turkey2",
+"TV 264.tr"
+],
+"TV27News.in": [
+"india",
+"TV27News.in"
+],
+"TV2Bornholm.dk": [
+"denmark",
+"TV2Bornholm.dk"
+],
+"TV2Comedy.hu": [
+"hungary1",
+"TV2 Comedy.hu"
+],
+"TV2Kids.hu": [
+"hungary1",
+"TV2 Kids.hu"
+],
+"TV2Sef.hu": [
+"hungary1",
+"TV2 Séf.hu"
+],
+"TV3.lt": [
+"lithuania",
+"TV3.lt"
+],
+"TV3.ru": [
+"russia",
+"TV3.ru"
+],
+"TV3Plus.dk": [
+"denmark",
+"TV3.dk"
+],
+"TV4.hu": [
+"hungary1",
+"TV 4 (HD).hu"
+],
+"TV4.us": [
+"unitedstates3",
+"KRON San Francisco, CA (4).us"
+],
+"TV5.mn": [
+"mongolia1",
+"TV5.mn"
+],
+"TV5Kannada.in": [
+"india",
+"TV5Kannada.in"
+],
+"TV8.lt": [
+"lithuania",
+"TV8.lt"
+],
+"TV8.mn": [
+"mongolia1",
+"TV8.mn"
+],
+"TV8.sk": [
+"slovakia2",
+"TV8.sk"
+],
+"TV9.mn": [
+"mongolia1",
+"TV9.mn"
+],
+"TV9Bangla.in": [
+"india",
+"TV9Bangla.in"
+],
+"TV9Bharatvarsh.in": [
+"india",
+"TV9Bharatvarsh.in"
+],
+"TV9Gujarati.in": [
+"india",
+"TV9Gujarati.in"
+],
+"TV9Kannada.in": [
+"india",
+"TV9Kannada.in"
+],
+"TV9Marathi.in": [
+"india",
+"TV9Marathi.in"
+],
+"TV9Telugu.in": [
+"india",
+"TV9Telugu.in"
+],
+"TVC.pl": [
+"poland",
+"TVC.pl"
+],
+"TVCancaoNova.br": [
+"brazil",
+"CancaoNova.br"
+],
+"TVCultura.br": [
+"brazil",
+"Cultura.br"
+],
+"TVEger.hu": [
+"hungary1",
+"TV Eger.hu"
+],
+"TVFamilia.ve": [
+"venezuela1",
+"TV FAMILIA.ve"
+],
+"TVHram.rs": [
+"serbia1",
+"TV Hram.rs"
+],
+"TVI.pt": [
+"portugal",
+"TVI.pt"
+],
+"TVLandSitcoms.us": [
+"unitedstates9",
+"TV Land Sitcoms.us"
+],
+"TVLocAll.sk": [
+"slovakia2",
+"TV LocAll.sk"
+],
+"TVM3.ch": [
+"switzerland2",
+"TVM3.ch"
+],
+"TVMigrante.mx": [
+"mexico2",
+"TV MIGRANTE.mx"
+],
+"TVN.cl": [
+"chile1",
+"TVN.cl"
+],
+"TVNRSR.sk": [
+"slovakia2",
+"tv NRSR.sk"
+],
+"TVNiksic.me": [
+"montenegro1",
+"TV Nikšić.me"
+],
+"TVOCanal23.sv": [
+"elsalvador1",
+"TVO Canal 23.sv"
+],
+"TVP1.pl": [
+"poland",
+"TVP1.pl"
+],
+"TVP2.pl": [
+"poland",
+"TVP2.pl"
+],
+"TVP3Warszawa.pl": [
+"poland",
+"TVP3Warszawa.pl"
+],
+"TVPWorld.pl": [
+"poland",
+"TVPWorld.pl"
+],
+"TVPanon.rs": [
+"serbia1",
+"Panon TV.rs"
+],
+"TVPanorama.sk": [
+"slovakia2",
+"TV Panoráma.sk"
+],
+"TVPaprika.hu": [
+"hungary1",
+"TV Paprika (HD).hu"
+],
+"TVPirveli.ge": [
+"georgia2",
+"TV Pirveli.ge"
+],
+"TVPovazie.sk": [
+"slovakia1",
+"TV Považie.sk"
+],
+"TVR1.ro": [
+"romania",
+"TVR1.ro"
+],
+"TVR2.ro": [
+"romania",
+"TVR2.ro"
+],
+"TVR3.ro": [
+"romania",
+"TVR3.ro"
+],
+"TVRI.id": [
+"indonesia",
+"TVRI.id"
+],
+"TVRodina.bg": [
+"bulgaria2",
+"Rodina TV.bg"
+],
+"TVS.pl": [
+"poland",
+"TVS.pl"
+],
+"TVSLO1.si": [
+"slovenia",
+"SLO1.si"
+],
+"TVSLO2.si": [
+"slovenia",
+"SLO2.si"
+],
+"TVSN.au": [
+"australia",
+"TVSN.au"
+],
+"TVU.cl": [
+"chile1",
+"TVU.cl"
+],
+"TVUniversal.br": [
+"brazil",
+"Universal.br"
+],
+"TVUniversalEcuador.ec": [
+"ecuador1",
+"Canal Universal TV (Ecuador).ec"
+],
+"TVVita.sk": [
+"slovakia2",
+"TV Vita.sk"
+],
+"TVWest.ug": [
+"uganda1",
+"TV West.ug"
+],
+"TVes.ve": [
+"venezuela1",
+"TVES.ve"
+],
+"TamilVisionTV.ca": [
+"canada",
+"TAMILVISION.ca"
+],
+"Tamyr.ru": [
+"russia",
+"Tamyr.ru"
+],
+"TarangTV.in": [
+"india",
+"Tarang.in"
+],
+"TaraqqiyotTV.uz": [
+"uzbekistan1",
+"Taraqqiyot TV.uz"
+],
+"Taroteame.es": [
+"spain",
+"Taroteame.es"
+],
+"Tastemade.us": [
+"unitedstates7",
+"Tastemade.us"
+],
+"TebeoTV.fr": [
+"france",
+"Tebeo.fr"
+],
+"TeenNick.pl": [
+"poland",
+"TeenNick.pl"
+],
+"Tele5.pl": [
+"poland",
+"Tele5.pl"
+],
+"TeleAntillas.dr": [
+"dominican1",
+"Canal 2 de República Dominicana (Teleantillas).do"
+],
+"TeleDom.ru": [
+"russia",
+"Teledom.ru"
+],
+"TeleFormula.mx": [
+"mexico2",
+"TELEFORMULA.mx"
+],
+"TeleNostalgia.co": [
+"colombia1",
+"Telenostalgia.co"
+],
+"TeleRitmo.us": [
+"mexico2",
+"TELERITMO.mx"
+],
+"TeleTicino.ch": [
+"switzerland2",
+"TeleTicino.ch"
+],
+"Telecafe.co": [
+"colombia1",
+"Telecafé.co"
+],
+"Telecaribe.co": [
+"colombia1",
+"Telecaribe.co"
+],
+"Teleceiba.hn": [
+"honduras",
+"Teleceiba.hn"
+],
+"Telecentro.dr": [
+"dominican1",
+"Canal Telecentro (13 de República Dominicana).do"
+],
+"Teledeporte.es": [
+"spain",
+"Teledeporte.es"
+],
+"Telefe.ar": [
+"argentina",
+"Telefe.ar"
+],
+"TelefeInternacional.es": [
+"argentina",
+"Telefe.ar"
+],
+"Telefuturo.py": [
+"paraguay2",
+"Telefuturo.py"
+],
+"Teleislas.co": [
+"colombia2",
+"Teleislas.co"
+],
+"Telemadrid.es": [
+"spain",
+"Telemadrid.es"
+],
+"Telemetro.pa": [
+"panama1",
+"Canal 13 de Panamá (Telemetro).pa"
+],
+"Telemicro.dr": [
+"dominican1",
+"Canal 5 de República Dominicana (Telemicro).do"
+],
+"TelemicroInternacional.do": [
+"dominican1",
+"Canal 5 de República Dominicana (Telemicro).do"
+],
+"Telemundo.dr": [
+"unitedstates5",
+"Telemundo.us"
+],
+"Telemundo.us": [
+"unitedstates5",
+"Telemundo.us"
+],
+"Telepacifico.co": [
+"colombia1",
+"Telepacifico.co"
+],
+"Telesambre.be": [
+"belgium",
+"TeleSambre.be"
+],
+"Telesistema11.dr": [
+"dominican1",
+"Canal Telesistema 11 (República Dominicana).do"
+],
+"Telestar1.ro": [
+"romania",
+"Telestar1.ro"
+],
+"Telesur.ve": [
+"venezuela1",
+"TELESUR.ve"
+],
+"Teletica7.cr": [
+"costarica1",
+"Canal 7 de Costa Rica (Teletica).cr"
+],
+"Teleunion.dr": [
+"dominican1",
+"Canal Teleunion (República Dominicana).do"
+],
+"Teleuniverso.do": [
+"dominican1",
+"Canal 29 de TeleUniverso (República Dominicana).do"
+],
+"Televen.ve": [
+"venezuela1",
+"TELEVEN.ve"
+],
+"TempoTV.tr": [
+"turkey2",
+"Tempo TV.tr"
+],
+"Terra.ua": [
+"ukraine",
+"Terra.ua"
+],
+"TerraViva.br": [
+"brazil",
+"TerraViva.br"
+],
+"ThairathTV.th": [
+"thailand2",
+"Thairath TV.th"
+],
+"TheAndyGriffithShow.us": [
+"unitedstates9",
+"The Andy Griffith Show.us"
+],
+"TheChallenge.us": [
+"unitedstates9",
+"The Challenge.us"
+],
+"TheConners.us": [
+"unitedstates9",
+"The Conners.us"
+],
+"TheDesignNetwork.us": [
+"unitedstates7",
+"The Design Network.us"
+],
+"TheFirstTV.us": [
+"unitedstates7",
+"The First.us"
+],
+"TheFishingHuntingChannel.hu": [
+"hungary1",
+"Fishing And Hunting Channel (HD).hu"
+],
+"TheGrioTV.us": [
+"unitedstates7",
+"TheGrio.us"
+],
+"TheJudgeJudyChannel.us": [
+"unitedstates9",
+"The Judge Judy Channel.us"
+],
+"TheNewDetectives.se": [
+"sweden3",
+"The New Detectives.se"
+],
+"TheNewDetectives.us": [
+"unitedstates9",
+"The New Detectives.us"
+],
+"ThePetCollective.us": [
+"unitedstates9",
+"The Pet Collective.us"
+],
+"ThePriceIsRight.us": [
+"unitedstates9",
+"The Price is Right.us"
+],
+"ThePriceIsRightTheBarkerEra.us": [
+"unitedstates9",
+"The Price is Right: The Barker Era.us"
+],
+"TheWildWildWest.us": [
+"unitedstates9",
+"The Wild Wild West.us"
+],
+"ThreesCompany.us": [
+"unitedstates9",
+"Three's Company.us"
+],
+"TiJi.ru": [
+"russia",
+"Tiji.ru"
+],
+"TienGiangTV.vn": [
+"vietnam1",
+"Tiền Giang HD.vn"
+],
+"TigoSportsPlus.py": [
+"paraguay2",
+"Tigo Sports.py"
+],
+"TinyHouseNation.us": [
+"unitedstates9",
+"Tiny House Nation.us"
+],
+"Tipik.be": [
+"belgium",
+"Tipik.be"
+],
+"Tolk.ru": [
+"russia",
+"Tolk.ru"
+],
+"Tooku.ru": [
+"russia",
+"Tooku.ru"
+],
+"TortuesNinjaTV.us": [
+"unitedstates9",
+"Tortues Ninja TV.us"
+],
+"TotallyTurtles.us": [
+"unitedstates9",
+"Totally Turtles.us"
+],
+"TraLaLaTV.ro": [
+"romania",
+"TraLaLa.ro"
+],
+"TraVinhTV.vn": [
+"vietnam1",
+"Trà Vinh TV.vn"
+],
+"TraceUrban.fr": [
+"france",
+"TraceUrban.fr"
+],
+"Trailers.es": [
+"spain",
+"Trailers.es"
+],
+"TravelChannel.hu": [
+"hungary1",
+"Travel Channel (HD).hu"
+],
+"Travelxp.in": [
+"india",
+"Travelxp.in"
+],
+"Trece.py": [
+"paraguay2",
+"El Trece.py"
+],
+"Trofei.ua": [
+"ukraine",
+"Trofei.ua"
+],
+"True4U.th": [
+"thailand2",
+"True4U.th"
+],
+"TrueCrimeNow.us": [
+"unitedstates9",
+"True Crime Now.us"
+],
+"TshwaneTV.za": [
+"southafrica1",
+"Tshwane TV.za"
+],
+"UATV.cl": [
+"chile1",
+"Universidad Autónoma Temuco (UATV).cl"
+],
+"UCVTV.cl": [
+"chile1",
+"UCV TV.cl"
+],
+"UDAR.ru": [
+"russia",
+"Udar.ru"
+],
+"USMPTV.pe": [
+"peru",
+"UsmpTV.pe"
+],
+"UTV.ro": [
+"romania",
+"UTV.ro"
+],
+"UgraTV.ru": [
+"russia",
+"Ugra.ru"
+],
+"Unicanal.py": [
+"paraguay2",
+"Unicanal.py"
+],
+"Unitel.bo": [
+"bolivia",
+"UNITEL.bo"
+],
+"Unitel.pe": [
+"peru",
+"Unitel.pe"
+],
+"UniversalTVLatinAmerica.us": [
+"dominican1",
+"Canal Universal TV (República Dominicana).do"
+],
+"Univision.us": [
+"unitedstates5",
+"Univision.us"
+],
+"UnivisionLatinAmerica.mx": [
+"mexico1",
+"Univision.mx"
+],
+"UnivisionTlnovelas.us": [
+"unitedstates10",
+"Univisión tlnovelas.us"
+],
+"UnsolvedMysteries.us": [
+"unitedstates9",
+"Unsolved Mysteries.us"
+],
+"Usadba.ru": [
+"russia",
+"Usadba.ru"
+],
+"UzReportTV.uz": [
+"uzbekistan1",
+"UzReport HD.uz"
+],
+"VOX.de": [
+"germany",
+"VOX.de"
+],
+"VTV.id": [
+"indonesia",
+"VTV.id"
+],
+"VTV1.vn": [
+"vietnam1",
+"VTV1 HD.vn"
+],
+"VTV2.vn": [
+"vietnam1",
+"VTV2 HD.vn"
+],
+"VTV3.vn": [
+"vietnam1",
+"VTV3 HD.vn"
+],
+"VTV4.vn": [
+"vietnam1",
+"VTV4 HD.vn"
+],
+"VTV5.vn": [
+"vietnam1",
+"VTV5 HD.vn"
+],
+"VTV5TayNamBo.vn": [
+"vietnam1",
+"VTV5 Tây Nam Bộ (HD).vn"
+],
+"VTV5TayNguyen.vn": [
+"vietnam1",
+"VTV5 Tây Nguyên (HD).vn"
+],
+"VTV7.vn": [
+"vietnam1",
+"VTV7 HD.vn"
+],
+"VTV8.vn": [
+"vietnam1",
+"VTV8 HD.vn"
+],
+"VTV9.vn": [
+"vietnam1",
+"VTV9 HD.vn"
+],
+"ValeTV.ve": [
+"venezuela1",
+"VALE TV.ve"
+],
+"Value24TV.it": [
+"italy1",
+"VALUE 24 TV.it"
+],
+"VanithaTV.in": [
+"india",
+"Vanitha.in"
+],
+"VasarhelyiTelevizio.hu": [
+"hungary1",
+"Vásárhelyi Televízió.hu"
+],
+"Vedic.in": [
+"india",
+"Vedic.in"
+],
+"Venevision.ve": [
+"venezuela1",
+"VENEVISION.ve"
+],
+"VenevisionInternacional.ve": [
+"venezuela1",
+"VENEVISION.ve"
+],
+"VepacoTV.ve": [
+"venezuela1",
+"VEPACO TV.ve"
+],
+"VerginaTV.gr": [
+"greece",
+"VERGINA.gr"
+],
+"Vetta24.ru": [
+"russia",
+"Vetta24.ru"
+],
+"ViaMatele.fr": [
+"france",
+"ViaMatele.fr"
+],
+"Viasat2.hu": [
+"hungary1",
+"Viasat 2.hu"
+],
+"Viasat3.hu": [
+"hungary1",
+"Viasat 3 (HD).hu"
+],
+"Viasat6.hu": [
+"hungary1",
+"Viasat 6 (HD).hu"
+],
+"ViasatExplore.bg": [
+"bulgaria4",
+"Viasat Explore.bg"
+],
+"ViasatHistory.bg": [
+"bulgaria1",
+"Viasat History.bg"
+],
+"ViasatHistory.hu": [
+"hungary1",
+"Viasat History (HD).hu"
+],
+"ViasatNature.hu": [
+"hungary1",
+"Viasat Nature (HD).hu"
+],
+"VinhLongTV1.vn": [
+"vietnam1",
+"Vĩnh Long 1 HD.vn"
+],
+"VinhLongTV2.vn": [
+"vietnam1",
+"Vĩnh Long 2 HD.vn"
+],
+"VinhLongTV3.vn": [
+"vietnam1",
+"Vĩnh Long 3 HD.vn"
+],
+"VinhLongTV4.vn": [
+"vietnam1",
+"Vĩnh Long 4 HD.vn"
+],
+"Vkus.ru": [
+"russia",
+"Vkus.ru"
+],
+"Volga.ru": [
+"russia",
+"Volga.ru"
+],
+"Vostok24.ru": [
+"russia",
+"Vostok24.ru"
+],
+"W24.at": [
+"austria",
+"W24.at"
+],
+"W9.fr": [
+"france",
+"W9.fr"
+],
+"WECN.pr": [
+"puertorico2",
+"WECN.pr"
+],
+"WELT.de": [
+"germany",
+"WELT.de"
+],
+"WION.in": [
+"india",
+"WION.in"
+],
+"WOS.nl": [
+"netherlands",
+"WOS.nl"
+],
+"WPIXHD.us": [
+"unitedstates10",
+"WPIX.us"
+],
+"WalkerTexasRanger.us": [
+"unitedstates9",
+"Walker Texas Ranger.us"
+],
+"WapTV.ng": [
+"nigeria1",
+"WAP TV.ng"
+],
+"WeatherNation.us": [
+"unitedstates10",
+"WeatherNation.us"
+],
+"WeedsNurseJackie.us": [
+"unitedstates9",
+"Weeds / Nurse Jackie.us"
+],
+"WildTV.ca": [
+"canada",
+"WILD.TV.ca"
+],
+"WillaxTV.pe": [
+"peru",
+"Willax.pe"
+],
+"WillowSports.us": [
+"unitedstates9",
+"Willow Sports.us"
+],
+"WinPlusFutbol.co": [
+"colombia2",
+"Win+Futbol.co"
+],
+"WooHoo.br": [
+"brazil",
+"WooHoo.br"
+],
+"WorkpointTV.th": [
+"thailand2",
+"Workpoint.th"
+],
+"WorldPokerTour.us": [
+"unitedstates9",
+"World Poker Tour.us"
+],
+"Wydarzenia24.pl": [
+"poland",
+"Wydarzenia24.pl"
+],
+"XITE.nl": [
+"netherlands",
+"XITE.nl"
+],
+"YTATV.us": [
+"unitedstates2",
+"YTA.us"
+],
+"YoMTV.us": [
+"unitedstates9",
+"Yo! MTV.us"
+],
+"Yoshlar.uz": [
+"uzbekistan1",
+"Yoshlar HD.uz"
+],
+"ZDF.de": [
+"germany",
+"ZDF.de"
+],
+"ZDFneo.de": [
+"germany",
+"ZDFneo.de"
+],
+"ZalaegerszegiTV.hu": [
+"hungary1",
+"Zalaegerszegi TV.hu"
+],
+"Zee24Kalak.in": [
+"india",
+"Zee24Kalak.in"
+],
+"Zee24Taas.in": [
+"india",
+"Zee24Taas.in"
+],
+"Zenebutik.hu": [
+"hungary1",
+"Zenebutik TV.hu"
+],
+"Zhara.ru": [
+"russia",
+"Zhara.ru"
+],
+"Zoom.il": [
+"israel",
+"zoom.il"
+],
+"Zoom.in": [
+"india",
+"Zoom.in"
+],
+"Zoom.ua": [
+"ukraine",
+"Zoom.ua"
+],
+"Zoopark.ru": [
+"russia",
+"Zoopark.ru"
+],
+"Zvezda.ru": [
+"russia",
+"Zvezda.ru"
+],
+"arte.de": [
+"germany",
+"ARTE.de"
+],
+"arte.fr": [
+"france",
+"Arte.fr"
+],
+"black.ru": [
+"russia",
+"black.ru"
+],
+"cdn37.do": [
+"dominican1",
+"Canal 37 de República Dominicana (CDN).do"
+],
+"ducktv.sk": [
+"slovakia3",
+"ducktv HD.sk"
+],
+"ntv.al": [
+"albania",
+"NTV.al"
+],
+"red.ru": [
+"russia",
+"red.ru"
+],
+"sixx.de": [
+"germany",
+"sixx.de"
+],
+"tagesschau24.de": [
+"germany",
+"tagesschau24.de"
+],
+"talkSPORT.uk": [
+"unitedkingdom",
+"TalkSport.uk"
+]
+}
+}

@@ -1,0 +1,24 @@
+# Compilación y configuración local
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.apk
+*.jks
+*.keystore
+
+# Copias de seguridad y archivos de prueba
+respaldo_antes_media3_1.11/
+listas_originales/
+listas_apartadas/
+telemicro.html
+zeno_primera.html
+test_segment.ts
+
+# Pruebas antiguas sueltas (se quedan en el PC)
+check_dr.py
+extract.py
+find_stream.py
+list_dr.ps1
+organize_dr.py

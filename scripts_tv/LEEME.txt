@@ -1,0 +1,20 @@
+Actualización de la lista de TV (iptv_Global.m3u)
+
+Datos de trabajo en una carpeta aparte, p. ej. W:
+  W/iptvorg/  streams.json channels.json logos.json blocklist.json countries.json  (https://iptv-org.github.io/api/)
+  W/iptvorg/epg/    guías XMLTV de iptv-epg.org (cc.xml.gz) e i.mjh.nz (mjh_<Proveedor>_all.xml.gz)
+  W/iptvorg/xm/     listas .txt de https://xtream-masters.com/epg/   + W/iptvorg/xm.html (la página del listado)
+  W/iptvorg/xmxml/  guías .xml.gz de xtream-masters que se usen (para verificar programación)
+
+Pasos (desde W, con los scripts copiados ahí):
+  1. python -I stage1_test.py W/iptvorg "J:/CAR MEDIA PRO-3" W/iptvorg/probe.json   -> prueba todas las URLs
+  2. python -I epgchans.py W/iptvorg/epg W/iptvorg/epgchans.json                   -> canales de cada guía
+     python -I epgchans.py W/iptvorg/xmxml W/iptvorg/xm_chans.json
+  3. python -I stage2_build.py W "J:/CAR MEDIA PRO-3"                               -> reemplazos, nuevos, duplicados, logos
+  4. python -I stage3_epg.py W "J:/CAR MEDIA PRO-3" --write                         -> EPG y escritura de las dos listas
+  5. python -I audit.py app/src/main/assets/iptv_Global.m3u                         -> auditoría
+Después subir IPTV_PLAYLIST_VERSION en SampleDataProvider.kt para que la app recargue la lista.
+
+Para que los canales dominicanos conserven su número (Telesistema = 11, etc.): python -I scripts_tv/ordenar_rd.py
+La prueba automática no distingue un cartel de "NO SEÑAL" de un programa: conviene mirar una imagen de cada canal importante.
+wind.do: usar la señal _720.m3u8 o _1080.m3u8; la lista _master.m3u8 devuelve un cartel.

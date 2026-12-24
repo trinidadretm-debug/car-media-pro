@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">CAR MEDIA PRO</string>
+    <string name="app_subtitle">M3U • MP3 • VIDEO • ANDROID AUTO</string>
+    <string name="tab_radio">RADIO</string>
+    <string name="tab_music">MÚSICA</string>
+    <string name="tab_videos">VIDEOS</string>
+    <string name="now_playing">REPRODUCIENDO AHORA</string>
+    <string name="radio_m3u">RADIO M3U</string>
+    <string name="music_mp3">MÚSICA MP3</string>
+    <string name="video_player">REPRODUCTOR DE VIDEO</string>
+    <string name="recommended_content">CONTENIDO RECOMENDADO</string>
+    <string name="live">LIVE</string>
+    <string name="equalizer">Ecualizador</string>
+    <string name="visualizer">Visualizador</string>
+    <string name="add_m3u">AGREGAR LISTA M3U</string>
+    <string name="explore_music">EXPLORAR MÚSICA / USB</string>
+</resources>
